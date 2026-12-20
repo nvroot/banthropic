@@ -135,11 +135,11 @@ None of the companies or model families below are restricted by BANTROPIC. You c
 | Company | Flagship Models | Chat (Website) | Developer / API Platform |
 | --- | --- | --- | --- |
 | **OpenAI** | GPT 6.3 Astra | [chatgpt.com](https://chatgpt.com) | [platform.openai.com](https://platform.openai.com) |
-| **xAI** | Grok 4.7 | [grok.com](https://grok.com) | [docs.x.ai](https://docs.x.ai) |
-| **Google DeepMind** | Gemini Carbon | [gemini.google.com](https://gemini.google.com) | [ai.google.dev](https://ai.google.dev) |
-| **Z.ai (Zhipu AI)** | GLM-5.4 | [chat.z.ai](https://chat.z.ai) | [docs.z.ai](https://docs.z.ai) |
-| **MiniMax** | MiniMax M4 / H3 | [chat.minimax.io](https://chat.minimax.io) | [platform.minimax.io](https://platform.minimax.io) |
-| **Moonshot AI** | Kimi K3.1 Pro | [kimi.com](https://www.kimi.com) | [platform.moonshot.ai](https://platform.moonshot.ai) |
+| **xAI** | Grok 4.7 | [grok.com](https://grok.com) | [console.x.ai](https://console.x.ai/) |
+| **Google DeepMind** | Gemini Carbon | [gemini.google.com](https://gemini.google.com) | [aistudio.google.com](https://aistudio.google.com/) |
+| **Z.ai (Zhipu AI)** | GLM-5.4 | [z.ai](https://z.ai/subscribe?ic=JEJKP4ARLD) | [docs.z.ai](https://docs.z.ai) |
+| **MiniMax** | MiniMax M4 / H3 | [agent.minimax.io](https://agent.minimax.io/) | [platform.minimax.io](https://platform.minimax.io) |
+| **Moonshot AI** | Kimi K3.1 Pro | [kimi.ai](https://www.kimi.ai/activities/en/invite/share?scenario=subscribe&from=share_poster&invitation_code=2JNAMC) | [platform.kimi.ai](https://platform.kimi.ai/) |
 | **DeepSeek** | DeepSeek 4.1 Flash 1214 | [chat.deepseek.com](https://chat.deepseek.com) | [platform.deepseek.com](https://platform.deepseek.com) |
 ---
 
