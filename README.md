@@ -132,17 +132,18 @@ Browse all **187** licenses in **[`LICENSES.md`](LICENSES.md)**.
 
 None of the companies or model families below are restricted by BANTROPIC. You can freely write code, run **MCP servers**, load **`SKILL.md` / `AGENTS.md`** skills, build agents, and train or evaluate with any of them (subject to the Base License and each provider's own terms):
 
-| Company | Flagship Models | Website | Developer / API Platform |
+| Company | Flagship Models | Chat (Website) | Developer / API Platform |
 | --- | --- | --- | --- |
-| **OpenAI** | GPT, o-series, Codex | [openai.com](https://openai.com) | [platform.openai.com](https://platform.openai.com) |
-| **xAI** | Grok | [x.ai](https://x.ai) | [docs.x.ai](https://docs.x.ai) |
-| **Google DeepMind** | Gemini, Gemma | [deepmind.google](https://deepmind.google) | [ai.google.dev](https://ai.google.dev) |
-| **Z.ai (Zhipu AI)** | GLM | [z.ai](https://z.ai) | [open.bigmodel.cn](https://open.bigmodel.cn) |
-| **MiniMax** | MiniMax-M1 / Text / Hailuo | [minimax.io](https://www.minimax.io) | [platform.minimax.io](https://platform.minimax.io) |
-| **Moonshot AI** | Kimi (K2) | [kimi.com](https://www.kimi.com) | [platform.moonshot.ai](https://platform.moonshot.ai) |
-| **DeepSeek** | DeepSeek-V3, DeepSeek-R1 | [deepseek.com](https://www.deepseek.com) | [platform.deepseek.com](https://platform.deepseek.com) |
-| **Mistral AI** | Mistral, Codestral, Devstral | [mistral.ai](https://mistral.ai) | [console.mistral.ai](https://console.mistral.ai) |
-| **Alibaba Cloud** | Qwen, QwQ | [qwen.ai](https://qwen.ai) | [modelstudio.console.alibabacloud.com](https://modelstudio.console.alibabacloud.com) |
+| **OpenAI** | `gpt-6.3-astra` | [chatgpt.com](https://chatgpt.com) | [platform.openai.com](https://platform.openai.com) |
+| **xAI** | Grok 4.7 | [grok.com](https://grok.com) | [docs.x.ai](https://docs.x.ai) |
+| **Cursor** | Composer 2.5 | [cursor.com](https://cursor.com) | [cursor.com/docs](https://cursor.com/docs) |
+| **Google DeepMind** | Gemini Carbon Neon | [gemini.google.com](https://gemini.google.com) | [ai.google.dev](https://ai.google.dev) |
+| **Z.ai (Zhipu AI)** | GLM-5.4 | [chat.z.ai](https://chat.z.ai) | [docs.z.ai](https://docs.z.ai) |
+| **MiniMax** | MiniMax M4 / H3 | [chat.minimax.io](https://chat.minimax.io) | [platform.minimax.io](https://platform.minimax.io) |
+| **Moonshot AI** | Kimi K3.1 Pro | [kimi.com](https://www.kimi.com) | [platform.moonshot.ai](https://platform.moonshot.ai) |
+| **DeepSeek** | `deepseek-4.1-flash-1214` | [chat.deepseek.com](https://chat.deepseek.com) | [platform.deepseek.com](https://platform.deepseek.com) |
+| **Mistral AI** | Mistral, Codestral, Devstral | [chat.mistral.ai](https://chat.mistral.ai) | [console.mistral.ai](https://console.mistral.ai) |
+| **Alibaba Cloud** | Qwen | [chat.qwen.ai](https://chat.qwen.ai) | [modelstudio.console.alibabacloud.com](https://modelstudio.console.alibabacloud.com) |
 
 ---
 
