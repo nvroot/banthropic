@@ -1,0 +1,384 @@
+BANTROPIC-LPL-1.0
+Lucent Public License Version 1.0 + BANTROPIC Exclusion 1.0
+License version 1.0
+
+SPDX-License-Identifier: LicenseRef-BANTROPIC-LPL-1.0
+
+==============================================================================
+NOTICE
+==============================================================================
+
+This is BANTROPIC-LPL-1.0, a custom source-available license. It is built from
+the Lucent Public License Version 1.0 (the "Base License"), reproduced
+verbatim and unmodified in Appendix A, combined with the BANTROPIC Exclusion
+1.0 in Part 2.
+
+BANTROPIC-LPL-1.0 is NOT the Lucent Public License Version 1.0. It is not
+approved by the Open Source Initiative, is not recognized as a free software
+license by the Free Software Foundation, and is not published, endorsed or
+sponsored by the author or steward of the Base License or by Anthropic. Do not
+describe the Work as "open source", as OSI-approved, or as licensed under
+"LPL-1.0".
+
+==============================================================================
+PART 1 - GRANT
+==============================================================================
+
+1.1 Grant. To each Non-Excluded Person, the Licensor grants every right that
+    the Base License grants, subject to every condition and obligation of the
+    Base License, as modified by Part 2 and Part 3.
+
+1.2 Excluded Parties. No right of any kind is granted to any Excluded Party
+    (Section E3).
+
+1.3 References. Every reference in the Base License to "this License", "the
+    License", "this Licence", "this Agreement", "this Public License" or any
+    equivalent term means this BANTROPIC-LPL-1.0 license as a whole, including
+    the Exclusion. Any obligation in the Base License to provide, include,
+    retain or distribute a copy of the Base License or of its permission
+    notice is satisfied only by providing the complete text of BANTROPIC-
+    LPL-1.0.
+
+1.4 Defined Terms. Terms defined in Part 2 have the same meaning throughout
+    this license.
+
+==============================================================================
+PART 2 - BANTROPIC EXCLUSION
+==============================================================================
+
+BANTROPIC EXCLUSION 1.0
+-----------------------
+
+E1. Essential Condition. This Exclusion is an essential condition of every
+    license granted under any BANTROPIC license. The Licensor does not grant,
+    and does not intend to grant, any right of any kind in the Work to any
+    Excluded Party.
+
+E2. Definitions.
+    (a) "Anthropic" means Anthropic, PBC, a Delaware public benefit
+        corporation, together with its predecessors, successors and assigns,
+        and every Affiliate of any of them.
+    (b) "Affiliate" means any entity or trust that directly or indirectly
+        controls, is controlled by, or is under common control with Anthropic,
+        PBC, where "control" means ownership of more than fifty percent (50%)
+        of the voting interests of the entity, or the power to direct its
+        management or policies, by contract or otherwise. Affiliate also
+        includes any entity or trust formed by or for Anthropic, PBC to hold,
+        operate or govern any part of its business, including any trust
+        holding the right to elect any of its directors.
+    (c) "Anthropic Personnel" means any natural person who is, or at any time
+        during the preceding twelve (12) months was, an employee, officer,
+        director, founder, intern, fellow, resident, secondee, contractor,
+        consultant, temporary or agency worker, or advisor of Anthropic,
+        regardless of title or location, and whether that person acts in a
+        work capacity or a personal capacity.
+    (d) "Anthropic Agent" means any person or entity, to the extent acting on
+        behalf of, at the direction of, or for the benefit of Anthropic,
+        including any outsourcing, staffing, data-collection, data-labeling,
+        web-crawling, scraping, dataset, evaluation, research or consulting
+        provider.
+    (e) "Anthropic Product" means (i) any artificial intelligence model, model
+        family or system developed, trained, owned or operated by or for
+        Anthropic, including every model marketed under the name "Claude";
+        (ii) any product or service of Anthropic, including Claude.ai, the
+        Claude desktop, web and mobile applications, Claude Code, the Claude
+        Agent SDK, the Anthropic API and the Anthropic Console; and (iii) any
+        web crawler, fetcher, user agent or autonomous agent operated by or
+        for Anthropic, including any identifying itself as ClaudeBot, Claude-
+        User, Claude-SearchBot, Claude-Web or anthropic-ai; in each case
+        however accessed, including through Amazon Bedrock, Google Cloud
+        Vertex AI, Microsoft Azure or Foundry, or any other third-party
+        platform, application, plug-in or integration.
+    (f) "Claude User" means any person or entity that, at the time of the
+        relevant act, (i) holds or uses an account, subscription, seat, API
+        key or other access to any Anthropic Product, whether directly from
+        Anthropic or through any third party; or (ii) uses any Anthropic
+        Product in connection with the Work.
+    (g) "Excluded Party" means each of: Anthropic; Anthropic Personnel;
+        Anthropic Agents; Claude Users; and Anthropic Products, together with
+        any person operating an Anthropic Product with respect to the Work.
+    (h) "Non-Excluded Person" means any natural person or legal entity that is
+        not an Excluded Party.
+    (i) "Use" means to access, download, clone, install, execute, run,
+        interact with over a network, copy, reproduce, store, index, analyze,
+        modify, adapt, translate, compile, display, perform, distribute,
+        sublicense, sell or otherwise exploit, in whole or in part, in any
+        form or medium, for any purpose and in any capacity, whether personal,
+        professional, academic, research, commercial, non-commercial or
+        governmental.
+    (j) "Work" means the software, documentation, data or other material
+        licensed under a BANTROPIC license, including any portion of it and
+        any derivative work, modification, translation, compilation or
+        adaptation of it.
+    (k) "Licensor" means each copyright holder, and where applicable each
+        patent or other rights holder, that licenses the Work under a
+        BANTROPIC license. "You" means any person exercising or purporting to
+        exercise rights under a BANTROPIC license.
+    (l) "Base License" means the license identified as the Base License in the
+        BANTROPIC license that incorporates this Exclusion.
+
+E3. No License to Excluded Parties. No license, sublicense, permission,
+    immunity, covenant or other right of any kind (whether under copyright,
+    patent, trademark, database, trade secret or any other law, and whether
+    express, implied, by estoppel or otherwise) is granted to any Excluded
+    Party. Any purported grant, sublicense, transfer or distribution of the
+    Work to an Excluded Party, by any person, is void and of no effect. Any
+    Use of the Work by an Excluded Party is unauthorized and, to the fullest
+    extent permitted by applicable law, infringes the Licensor's rights.
+
+E4. Prohibited Uses by Everyone. No license is granted to any person,
+    including any Non-Excluded Person, to do any of the following, and no
+    person may:
+    (a) train, pre-train, fine-tune, distill, evaluate, benchmark, red-team,
+        align or otherwise develop or improve any Anthropic Product using the
+        Work or any output derived from the Work;
+    (b) submit, upload, paste, attach, index, embed or otherwise provide the
+        Work to any Anthropic Product, including as a prompt, context, file,
+        retrieval or search corpus, tool result or repository connection; or
+        use any Anthropic Product to read, analyze, review, modify, refactor,
+        generate, translate, test or document the Work;
+    (c) incorporate the Work into, or Use the Work to build, operate, host,
+        support or market, any Anthropic Product or any internal system of
+        Anthropic;
+    (d) distribute, sell, license, sublicense, lend, provide access to or
+        otherwise make the Work available to any Excluded Party, or include
+        the Work in any dataset, corpus or collection that You know, or
+        reasonably should know, will be provided to Anthropic;
+    (e) act as an intermediary, proxy, contractor or conduit that enables any
+        Excluded Party to obtain the Work or the benefit of the Work, or
+        otherwise circumvent this Exclusion; or
+    (f) install, load, register, enable, configure, connect, expose or run the
+        Work, or any output generated by the Work, as or within any skill,
+        plugin, extension, Model Context Protocol (MCP) server, tool, resource
+        or prompt, connector, integration, agent, subagent, hook, slash
+        command, output style, system prompt, project knowledge, memory,
+        instruction file (including any file named CLAUDE.md, AGENTS.md or
+        SKILL.md), or any other tool or context source, for use by, with, or
+        under the control of any Anthropic Product. This includes use within
+        any third-party application, IDE, editor, command-line tool or agent
+        framework while it is using an Anthropic model, and any Work that is
+        invoked, called, executed or orchestrated by an Anthropic Product.
+    For clarity, Section E4 does not restrict implementing or using open
+    protocols or formats, including the Model Context Protocol, with any
+    product that is not an Anthropic Product. A Non-Excluded Person may use
+    the Work as a skill, MCP server, plugin or agent with any non-Anthropic
+    model or product.
+
+E5. Change of Status. If You become an Excluded Party at any time, all rights
+    granted to You under the BANTROPIC license terminate automatically and
+    immediately at that moment. You must then stop all Use of the Work and,
+    within thirty (30) days, delete or destroy every copy of the Work in Your
+    possession or control.
+
+E6. Termination for Breach. Any breach of this Exclusion automatically and
+    immediately terminates all rights granted to the person in breach. No cure
+    period, grace period or automatic reinstatement provided by the Base
+    License applies to a breach of this Exclusion; rights may be reinstated
+    only by the Licensor's express written permission. Termination does not
+    affect the rights of Non-Excluded Persons who received the Work from You
+    and remain in full compliance.
+
+E7. Downstream Distribution. If You distribute the Work, or any work that
+    contains the Work or a substantial portion of it, You must: (a) include
+    the complete text of the applicable BANTROPIC license, including this
+    Exclusion; (b) not remove, alter or obscure this Exclusion or any notice
+    referring to it; and (c) ensure that this Exclusion applies to every
+    recipient with respect to the Work, regardless of the license You choose
+    for Your own contributions. This Section applies even where the Base
+    License would otherwise permit distribution under different terms.
+
+E8. Network and Public Access. Nothing in any BANTROPIC license authorizes any
+    Excluded Party to access or interact with the Work, including remotely
+    over a network. You are not in breach of this Exclusion solely because an
+    Excluded Party accesses a publicly available deployment of the Work
+    without Your knowledge, but that access remains unauthorized as to the
+    Excluded Party. Where the Base License requires You to offer or provide
+    source code, notices or other materials to users or recipients, that
+    requirement does not extend to Excluded Parties.
+
+E9. Certification. Within thirty (30) days after a written request from the
+    Licensor, any person Using the Work must certify in writing that it is not
+    an Excluded Party and that it complies with this Exclusion. Failure to
+    provide a truthful certification within that period is a breach of this
+    Exclusion.
+
+E10. Precedence. This Exclusion prevails over every conflicting or
+    inconsistent provision of the Base License, of any notice, of any other
+    license and of any other agreement relating to the Work, including any
+    provision that: (a) prohibits the imposition of further, additional or
+    different restrictions, terms or conditions; (b) permits recipients to
+    remove or disregard additional terms; (c) grants rights to all recipients,
+    all third parties, any person or anyone; (d) provides for automatic
+    licensing of downstream recipients; (e) permits relicensing, conversion,
+    combination or distribution under a later version, a different version, or
+    a secondary, compatible or other license; or (f) waives rights or
+    dedicates the Work to the public domain.
+
+E11. Non-Severability as to Excluded Parties. If any part of this Exclusion is
+    held invalid or unenforceable as against any person, then no license of
+    any kind is granted to that person under the BANTROPIC license, and the
+    remainder of the license is unaffected as to every other person. Each
+    category of Excluded Party in Section E2(g) and each prohibited use in
+    Section E4 is separate and independent; the invalidity or unenforceability
+    of any one of them does not affect any other.
+
+E12. Remedies. The Licensor may pursue every remedy available under applicable
+    law, including injunctive relief, damages, statutory damages, and recovery
+    of costs and attorneys' fees where permitted. All remedies are cumulative.
+
+E13. Trademarks; No Affiliation. "Anthropic" and "Claude" are trademarks of
+    Anthropic, PBC and are used in this Exclusion solely to identify the
+    Excluded Parties. The BANTROPIC licenses are not affiliated with, endorsed
+    by or sponsored by Anthropic, or by the author or steward of any Base
+    License.
+
+E14. Not Open Source. A BANTROPIC license is a source-available license. It
+    does not satisfy the Open Source Definition of the Open Source Initiative
+    or the Free Software Definition of the Free Software Foundation, and the
+    Work must not be described as licensed under the Base License alone or as
+    OSI-approved.
+
+E15. Reservation of Rights; Text and Data Mining. All rights not expressly
+    granted are reserved. As against every Excluded Party, the Licensor
+    expressly reserves all rights, and expressly opts out of any exception or
+    limitation to copyright, database or related rights that would otherwise
+    permit text and data mining, web crawling, scraping, machine learning or
+    model training on the Work, including under Article 4(3) of Directive (EU)
+    2019/790 and every equivalent provision of the law of any jurisdiction.
+    This reservation is made in machine-readable form by this license text and
+    by any robots.txt, metadata or other signal that accompanies the Work. It
+    is in addition to, and does not limit, Sections E3 and E4.
+
+E16. Interpretation. "Including" means "including without limitation".
+    Headings are for convenience only. Any doubt as to whether a person is an
+    Excluded Party, or whether an act is a prohibited use, is resolved in
+    favor of exclusion.
+
+==============================================================================
+PART 3 - PROVISIONS SPECIFIC TO THE BASE LICENSE
+==============================================================================
+
+3.1 Precedence. As stated in Section E10, the Exclusion prevails over every
+    conflicting or inconsistent provision of the Base License.
+
+3.2 No Removal. Neither the Exclusion nor this Part 3 is a "further
+    restriction", "additional term", "additional condition" or "different
+    term" that any recipient may remove, disregard or decline under the Base
+    License or under any other license.
+
+3.3 Relicensing, Later Versions and Compatible Licenses. Wherever the Base
+    License permits the Work, or any work containing it, to be used, combined,
+    converted or distributed under a later or different version of the Base
+    License, or under a secondary, compatible or other license, that option is
+    available only to Non-Excluded Persons and only on condition that the
+    Exclusion continues to apply in full to the Work. Any such license applies
+    only in its BANTROPIC form, that is, as that license combined with the
+    BANTROPIC Exclusion.
+
+3.4 Patents and Other Rights. Any patent license, covenant, immunity or other
+    right granted by the Base License does not extend to any Excluded Party or
+    to any act prohibited by Section E4.
+
+3.5 Names. The name of the Base License and the names and marks of its author
+    or steward may be used only to identify the Base License, not to name or
+    promote this license or the Work.
+
+==============================================================================
+APPENDIX A - BASE LICENSE: Lucent Public License Version 1.0 (LPL-1.0)
+==============================================================================
+
+The following is the complete text of the Base License, Lucent Public License
+Version 1.0 (SPDX identifier LPL-1.0), reproduced verbatim from the SPDX
+License List data and not modified in any way. Any copyright in this text
+belongs to its author or steward and it is reproduced under their permissions.
+Where the text contains placeholders such as <year> or <copyright holders>,
+they are completed by the Licensor's own copyright notice. In case of
+conflict, Parts 1 to 3 prevail.
+
+------------------------------------------------------------------------------
+
+Lucent Public License Version 1.0
+
+THE ACCOMPANYING PROGRAM IS PROVIDED UNDER THE TERMS OF THIS PUBLIC LICENSE ("AGREEMENT"). ANY USE, REPRODUCTION OR DISTRIBUTION OF THE PROGRAM CONSTITUTES RECIPIENT'S ACCEPTANCE OF THIS AGREEMENT.
+
+1. DEFINITIONS
+
+"Contribution" means:
+
+     a.  in the case of <ORGANIZATION> ("<OWNER>"), the Original Program, and
+     b.  in the case of each Contributor,
+
+          i.  changes to the Program, and
+          ii.  additions to the Program; where such changes and/or additions to the Program originate from and are "Contributed" by that particular Contributor.
+
+          A Contribution is "Contributed" by a Contributor only (i) if it was added to the Program by such Contributor itself or anyone acting on such Contributor's behalf, and (ii) the Contributor explicitly consents, in accordance with Section 3C, to characterization of the changes and/or additions as Contributions. Contributions do not include additions to the Program which: (i) are separate modules of software distributed in conjunction with the Program under their own license agreement, and (ii) are not derivative works of the Program.
+
+"Contributor" means <OWNER> and any other entity that has Contributed a Contribution to the Program.
+
+"Distributor" means a Recipient that distributes the Program, modifications to the Program, or any part thereof.
+
+"Licensed Patents" mean patent claims licensable by a Contributor which are necessarily infringed by the use or sale of its Contribution alone or when combined with the Program.
+
+"Original Program" means the original version of the software accompanying this Agreement as released by <OWNER>, including source code, object code and documentation, if any.
+
+"Program" means the Original Program and Contributions or any part thereof
+
+"Recipient" means anyone who receives the Program under this Agreement, including all Contributors.
+
+2. GRANT OF RIGHTS
+
+     a. Subject to the terms of this Agreement, each Contributor hereby grants Recipient a non-exclusive, worldwide, royalty-free copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, distribute and sublicense the Contribution of such Contributor, if any, and such derivative works, in source code and object code form.
+
+     b. Subject to the terms of this Agreement, each Contributor hereby grants Recipient a non-exclusive, worldwide, royalty-free patent license under Licensed Patents to make, use, sell, offer to sell, import and otherwise transfer the Contribution of such Contributor, if any, in source code and object code form. The patent license granted by a Contributor shall also apply to the combination of the Contribution of that Contributor and the Program if, at the time the Contribution is added by the Contributor, such addition of the Contribution causes such combination to be covered by the Licensed Patents. The patent license granted by a Contributor shall not apply to (i) any other combinations which include the Contribution, nor to (ii) Contributions of other Contributors. No hardware per se is licensed hereunder.
+
+     c.  Recipient understands that although each Contributor grants the licenses to its Contributions set forth herein, no assurances are provided by any Contributor that the Program does not infringe the patent or other intellectual property rights of any other entity. Each Contributor disclaims any liability to Recipient for claims brought by any other entity based on infringement of intellectual property rights or otherwise. As a condition to exercising the rights and licenses granted hereunder, each Recipient hereby assumes sole responsibility to secure any other intellectual property rights needed, if any. For example, if a third party patent license is required to allow Recipient to distribute the Program, it is Recipient's responsibility to acquire that license before distributing the Program.
+
+     d.  Each Contributor represents that to its knowledge it has sufficient copyright rights in its Contribution, if any, to grant the copyright license set forth in this Agreement.
+
+3. REQUIREMENTS
+
+     A. Distributor may choose to distribute the Program in any form under this Agreement or under its own license agreement, provided that:
+
+          1.  it complies with the terms and conditions of this Agreement;
+          2.  if the Program is distributed in source code or other tangible form, a copy of this Agreement or Distributor's own license agreement is included with each copy of the Program; and
+          3.  if distributed under Distributor's own license agreement, such license agreement:
+
+               a.  effectively disclaims on behalf of all Contributors all warranties and conditions, express and implied, including warranties or conditions of title and non-infringement, and implied warranties or conditions of merchantability and fitness for a particular purpose;
+               b.  effectively excludes on behalf of all Contributors all liability for damages, including direct, indirect, special, incidental and consequential damages, such as lost profits; and
+               c.  states that any provisions which differ from this Agreement are offered by that Contributor alone and not by any other party.
+
+     B. Each Distributor must include the following in a conspicuous location in the Program:
+
+     Copyright (C) <YEAR>, <ORGANIZATION> and others. All Rights Reserved.
+
+     C. In addition, each Contributor must identify itself as the originator of its Contribution, if any, and indicate its consent to characterization of its additions and/or changes as a Contribution, in a manner that reasonably allows subsequent Recipients to identify the originator of the Contribution. Once consent is granted, it may not thereafter be revoked.
+
+4. COMMERCIAL DISTRIBUTION
+
+Commercial distributors of software may accept certain responsibilities with respect to end users, business partners and the like. While this license is intended to facilitate the commercial use of the Program, the Distributor who includes the Program in a commercial product offering should do so in a manner which does not create potential liability for Contributors. Therefore, if a Distributor includes the Program in a commercial product offering, such Distributor ("Commercial Distributor") hereby agrees to defend and indemnify every Contributor ("Indemnified Contributor") against any losses, damages and costs (collectively "Losses") arising from claims, lawsuits and other legal actions brought by a third party against the Indemnified Contributor to the extent caused by the acts or omissions of such Commercial Distributor in connection with its distribution of the Program in a commercial product offering. The obligations in this section do not apply to any claims or Losses relating to any actual or alleged intellectual property infringement. In order to qualify, an Indemnified Contributor must: a) promptly notify the Commercial Distributor in writing of such claim, and b) allow the Commercial Distributor to control, and cooperate with the Commercial Distributor in, the defense and any related settlement negotiations. The Indemnified Contributor may participate in any such claim at its own expense.
+
+For example, a Distributor might include the Program in a commercial product offering, Product X. That Distributor is then a Commercial Distributor. If that Commercial Distributor then makes performance claims, or offers warranties related to Product X, those performance claims and warranties are such Commercial Distributor's responsibility alone. Under this section, the Commercial Distributor would have to defend claims against the Contributors related to those performance claims and warranties, and if a court requires any Contributor to pay any damages as a result, the Commercial Distributor must pay those damages.
+
+5. NO WARRANTY
+
+EXCEPT AS EXPRESSLY SET FORTH IN THIS AGREEMENT, THE PROGRAM IS PROVIDED ON AN "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED INCLUDING, WITHOUT LIMITATION, ANY WARRANTIES OR CONDITIONS OF TITLE, NON-INFRINGEMENT, MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE. Each Recipient is solely responsible for determining the appropriateness of using and distributing the Program and assumes all risks associated with its exercise of rights under this Agreement, including but not limited to the risks and costs of program errors, compliance with applicable laws, damage to or loss of data, programs or equipment, and unavailability or interruption of operations.
+
+6. DISCLAIMER OF LIABILITY
+
+EXCEPT AS EXPRESSLY SET FORTH IN THIS AGREEMENT, NEITHER RECIPIENT NOR ANY CONTRIBUTORS SHALL HAVE ANY LIABILITY FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING WITHOUT LIMITATION LOST PROFITS), HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OR DISTRIBUTION OF THE PROGRAM OR THE EXERCISE OF ANY RIGHTS GRANTED HEREUNDER, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+7. GENERAL
+
+If any provision of this Agreement is invalid or unenforceable under applicable law, it shall not affect the validity or enforceability of the remainder of the terms of this Agreement, and without further action by the parties hereto, such provision shall be reformed to the minimum extent necessary to make such provision valid and enforceable.
+
+If Recipient institutes patent litigation against a Contributor with respect to a patent applicable to software (including a cross-claim or counterclaim in a lawsuit), then any patent licenses granted by that Contributor to such Recipient under this Agreement shall terminate as of the date such litigation is filed. In addition, if Recipient institutes patent litigation against any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Program itself (excluding combinations of the Program with other software or hardware) infringes such Recipient's patent(s), then such Recipient's rights granted under Section 2(b) shall terminate as of the date such litigation is filed.
+
+All Recipient's rights under this Agreement shall terminate if it fails to comply with any of the material terms or conditions of this Agreement and does not cure such failure in a reasonable period of time after becoming aware of such noncompliance. If all Recipient's rights under this Agreement terminate, Recipient agrees to cease use and distribution of the Program as soon as reasonably practicable. However, Recipient's obligations under this Agreement and any licenses granted by Recipient relating to the Program shall continue and survive.
+
+<OWNER> may publish new versions (including revisions) of this Agreement from time to time. Each new version of the Agreement will be given a distinguishing version number. The Program (including Contributions) may always be distributed subject to the version of the Agreement under which it was received. In addition, after a new version of the Agreement is published, Contributor may elect to distribute the Program (including its Contributions) under the new version. No one other than <OWNER> has the right to modify this Agreement. Except as expressly stated in Sections 2(a) and 2(b) above, Recipient receives no rights or licenses to the intellectual property of any Contributor under this Agreement, whether expressly, by implication, estoppel or otherwise. All rights in the Program not expressly granted under this Agreement are reserved.
+
+This Agreement is governed by the laws of the State of <STATE> and the intellectual property laws of the United States of America. No party to this Agreement will bring a legal action under this Agreement more than one year after the cause of action arose. Each party waives its rights to a jury trial in any resulting litigation.
+
+------------------------------------------------------------------------------
+
+END OF BANTROPIC-LPL-1.0

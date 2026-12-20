@@ -1,0 +1,469 @@
+BANTROPIC-RPL-1.5
+Reciprocal Public License 1.5 + BANTROPIC Exclusion 1.0
+License version 1.0
+
+SPDX-License-Identifier: LicenseRef-BANTROPIC-RPL-1.5
+
+==============================================================================
+NOTICE
+==============================================================================
+
+This is BANTROPIC-RPL-1.5, a custom source-available license. It is built from
+the Reciprocal Public License 1.5 (the "Base License"), reproduced verbatim
+and unmodified in Appendix A, combined with the BANTROPIC Exclusion 1.0 in
+Part 2.
+
+BANTROPIC-RPL-1.5 is NOT the Reciprocal Public License 1.5. It is not approved
+by the Open Source Initiative, is not recognized as a free software license by
+the Free Software Foundation, and is not published, endorsed or sponsored by
+the author or steward of the Base License or by Anthropic. Do not describe the
+Work as "open source", as OSI-approved, or as licensed under "RPL-1.5".
+
+==============================================================================
+PART 1 - GRANT
+==============================================================================
+
+1.1 Grant. To each Non-Excluded Person, the Licensor grants every right that
+    the Base License grants, subject to every condition and obligation of the
+    Base License, as modified by Part 2 and Part 3.
+
+1.2 Excluded Parties. No right of any kind is granted to any Excluded Party
+    (Section E3).
+
+1.3 References. Every reference in the Base License to "this License", "the
+    License", "this Licence", "this Agreement", "this Public License" or any
+    equivalent term means this BANTROPIC-RPL-1.5 license as a whole, including
+    the Exclusion. Any obligation in the Base License to provide, include,
+    retain or distribute a copy of the Base License or of its permission
+    notice is satisfied only by providing the complete text of BANTROPIC-
+    RPL-1.5.
+
+1.4 Defined Terms. Terms defined in Part 2 have the same meaning throughout
+    this license.
+
+==============================================================================
+PART 2 - BANTROPIC EXCLUSION
+==============================================================================
+
+BANTROPIC EXCLUSION 1.0
+-----------------------
+
+E1. Essential Condition. This Exclusion is an essential condition of every
+    license granted under any BANTROPIC license. The Licensor does not grant,
+    and does not intend to grant, any right of any kind in the Work to any
+    Excluded Party.
+
+E2. Definitions.
+    (a) "Anthropic" means Anthropic, PBC, a Delaware public benefit
+        corporation, together with its predecessors, successors and assigns,
+        and every Affiliate of any of them.
+    (b) "Affiliate" means any entity or trust that directly or indirectly
+        controls, is controlled by, or is under common control with Anthropic,
+        PBC, where "control" means ownership of more than fifty percent (50%)
+        of the voting interests of the entity, or the power to direct its
+        management or policies, by contract or otherwise. Affiliate also
+        includes any entity or trust formed by or for Anthropic, PBC to hold,
+        operate or govern any part of its business, including any trust
+        holding the right to elect any of its directors.
+    (c) "Anthropic Personnel" means any natural person who is, or at any time
+        during the preceding twelve (12) months was, an employee, officer,
+        director, founder, intern, fellow, resident, secondee, contractor,
+        consultant, temporary or agency worker, or advisor of Anthropic,
+        regardless of title or location, and whether that person acts in a
+        work capacity or a personal capacity.
+    (d) "Anthropic Agent" means any person or entity, to the extent acting on
+        behalf of, at the direction of, or for the benefit of Anthropic,
+        including any outsourcing, staffing, data-collection, data-labeling,
+        web-crawling, scraping, dataset, evaluation, research or consulting
+        provider.
+    (e) "Anthropic Product" means (i) any artificial intelligence model, model
+        family or system developed, trained, owned or operated by or for
+        Anthropic, including every model marketed under the name "Claude";
+        (ii) any product or service of Anthropic, including Claude.ai, the
+        Claude desktop, web and mobile applications, Claude Code, the Claude
+        Agent SDK, the Anthropic API and the Anthropic Console; and (iii) any
+        web crawler, fetcher, user agent or autonomous agent operated by or
+        for Anthropic, including any identifying itself as ClaudeBot, Claude-
+        User, Claude-SearchBot, Claude-Web or anthropic-ai; in each case
+        however accessed, including through Amazon Bedrock, Google Cloud
+        Vertex AI, Microsoft Azure or Foundry, or any other third-party
+        platform, application, plug-in or integration.
+    (f) "Claude User" means any person or entity that, at the time of the
+        relevant act, (i) holds or uses an account, subscription, seat, API
+        key or other access to any Anthropic Product, whether directly from
+        Anthropic or through any third party; or (ii) uses any Anthropic
+        Product in connection with the Work.
+    (g) "Excluded Party" means each of: Anthropic; Anthropic Personnel;
+        Anthropic Agents; Claude Users; and Anthropic Products, together with
+        any person operating an Anthropic Product with respect to the Work.
+    (h) "Non-Excluded Person" means any natural person or legal entity that is
+        not an Excluded Party.
+    (i) "Use" means to access, download, clone, install, execute, run,
+        interact with over a network, copy, reproduce, store, index, analyze,
+        modify, adapt, translate, compile, display, perform, distribute,
+        sublicense, sell or otherwise exploit, in whole or in part, in any
+        form or medium, for any purpose and in any capacity, whether personal,
+        professional, academic, research, commercial, non-commercial or
+        governmental.
+    (j) "Work" means the software, documentation, data or other material
+        licensed under a BANTROPIC license, including any portion of it and
+        any derivative work, modification, translation, compilation or
+        adaptation of it.
+    (k) "Licensor" means each copyright holder, and where applicable each
+        patent or other rights holder, that licenses the Work under a
+        BANTROPIC license. "You" means any person exercising or purporting to
+        exercise rights under a BANTROPIC license.
+    (l) "Base License" means the license identified as the Base License in the
+        BANTROPIC license that incorporates this Exclusion.
+
+E3. No License to Excluded Parties. No license, sublicense, permission,
+    immunity, covenant or other right of any kind (whether under copyright,
+    patent, trademark, database, trade secret or any other law, and whether
+    express, implied, by estoppel or otherwise) is granted to any Excluded
+    Party. Any purported grant, sublicense, transfer or distribution of the
+    Work to an Excluded Party, by any person, is void and of no effect. Any
+    Use of the Work by an Excluded Party is unauthorized and, to the fullest
+    extent permitted by applicable law, infringes the Licensor's rights.
+
+E4. Prohibited Uses by Everyone. No license is granted to any person,
+    including any Non-Excluded Person, to do any of the following, and no
+    person may:
+    (a) train, pre-train, fine-tune, distill, evaluate, benchmark, red-team,
+        align or otherwise develop or improve any Anthropic Product using the
+        Work or any output derived from the Work;
+    (b) submit, upload, paste, attach, index, embed or otherwise provide the
+        Work to any Anthropic Product, including as a prompt, context, file,
+        retrieval or search corpus, tool result or repository connection; or
+        use any Anthropic Product to read, analyze, review, modify, refactor,
+        generate, translate, test or document the Work;
+    (c) incorporate the Work into, or Use the Work to build, operate, host,
+        support or market, any Anthropic Product or any internal system of
+        Anthropic;
+    (d) distribute, sell, license, sublicense, lend, provide access to or
+        otherwise make the Work available to any Excluded Party, or include
+        the Work in any dataset, corpus or collection that You know, or
+        reasonably should know, will be provided to Anthropic;
+    (e) act as an intermediary, proxy, contractor or conduit that enables any
+        Excluded Party to obtain the Work or the benefit of the Work, or
+        otherwise circumvent this Exclusion; or
+    (f) install, load, register, enable, configure, connect, expose or run the
+        Work, or any output generated by the Work, as or within any skill,
+        plugin, extension, Model Context Protocol (MCP) server, tool, resource
+        or prompt, connector, integration, agent, subagent, hook, slash
+        command, output style, system prompt, project knowledge, memory,
+        instruction file (including any file named CLAUDE.md, AGENTS.md or
+        SKILL.md), or any other tool or context source, for use by, with, or
+        under the control of any Anthropic Product. This includes use within
+        any third-party application, IDE, editor, command-line tool or agent
+        framework while it is using an Anthropic model, and any Work that is
+        invoked, called, executed or orchestrated by an Anthropic Product.
+    For clarity, Section E4 does not restrict implementing or using open
+    protocols or formats, including the Model Context Protocol, with any
+    product that is not an Anthropic Product. A Non-Excluded Person may use
+    the Work as a skill, MCP server, plugin or agent with any non-Anthropic
+    model or product.
+
+E5. Change of Status. If You become an Excluded Party at any time, all rights
+    granted to You under the BANTROPIC license terminate automatically and
+    immediately at that moment. You must then stop all Use of the Work and,
+    within thirty (30) days, delete or destroy every copy of the Work in Your
+    possession or control.
+
+E6. Termination for Breach. Any breach of this Exclusion automatically and
+    immediately terminates all rights granted to the person in breach. No cure
+    period, grace period or automatic reinstatement provided by the Base
+    License applies to a breach of this Exclusion; rights may be reinstated
+    only by the Licensor's express written permission. Termination does not
+    affect the rights of Non-Excluded Persons who received the Work from You
+    and remain in full compliance.
+
+E7. Downstream Distribution. If You distribute the Work, or any work that
+    contains the Work or a substantial portion of it, You must: (a) include
+    the complete text of the applicable BANTROPIC license, including this
+    Exclusion; (b) not remove, alter or obscure this Exclusion or any notice
+    referring to it; and (c) ensure that this Exclusion applies to every
+    recipient with respect to the Work, regardless of the license You choose
+    for Your own contributions. This Section applies even where the Base
+    License would otherwise permit distribution under different terms.
+
+E8. Network and Public Access. Nothing in any BANTROPIC license authorizes any
+    Excluded Party to access or interact with the Work, including remotely
+    over a network. You are not in breach of this Exclusion solely because an
+    Excluded Party accesses a publicly available deployment of the Work
+    without Your knowledge, but that access remains unauthorized as to the
+    Excluded Party. Where the Base License requires You to offer or provide
+    source code, notices or other materials to users or recipients, that
+    requirement does not extend to Excluded Parties.
+
+E9. Certification. Within thirty (30) days after a written request from the
+    Licensor, any person Using the Work must certify in writing that it is not
+    an Excluded Party and that it complies with this Exclusion. Failure to
+    provide a truthful certification within that period is a breach of this
+    Exclusion.
+
+E10. Precedence. This Exclusion prevails over every conflicting or
+    inconsistent provision of the Base License, of any notice, of any other
+    license and of any other agreement relating to the Work, including any
+    provision that: (a) prohibits the imposition of further, additional or
+    different restrictions, terms or conditions; (b) permits recipients to
+    remove or disregard additional terms; (c) grants rights to all recipients,
+    all third parties, any person or anyone; (d) provides for automatic
+    licensing of downstream recipients; (e) permits relicensing, conversion,
+    combination or distribution under a later version, a different version, or
+    a secondary, compatible or other license; or (f) waives rights or
+    dedicates the Work to the public domain.
+
+E11. Non-Severability as to Excluded Parties. If any part of this Exclusion is
+    held invalid or unenforceable as against any person, then no license of
+    any kind is granted to that person under the BANTROPIC license, and the
+    remainder of the license is unaffected as to every other person. Each
+    category of Excluded Party in Section E2(g) and each prohibited use in
+    Section E4 is separate and independent; the invalidity or unenforceability
+    of any one of them does not affect any other.
+
+E12. Remedies. The Licensor may pursue every remedy available under applicable
+    law, including injunctive relief, damages, statutory damages, and recovery
+    of costs and attorneys' fees where permitted. All remedies are cumulative.
+
+E13. Trademarks; No Affiliation. "Anthropic" and "Claude" are trademarks of
+    Anthropic, PBC and are used in this Exclusion solely to identify the
+    Excluded Parties. The BANTROPIC licenses are not affiliated with, endorsed
+    by or sponsored by Anthropic, or by the author or steward of any Base
+    License.
+
+E14. Not Open Source. A BANTROPIC license is a source-available license. It
+    does not satisfy the Open Source Definition of the Open Source Initiative
+    or the Free Software Definition of the Free Software Foundation, and the
+    Work must not be described as licensed under the Base License alone or as
+    OSI-approved.
+
+E15. Reservation of Rights; Text and Data Mining. All rights not expressly
+    granted are reserved. As against every Excluded Party, the Licensor
+    expressly reserves all rights, and expressly opts out of any exception or
+    limitation to copyright, database or related rights that would otherwise
+    permit text and data mining, web crawling, scraping, machine learning or
+    model training on the Work, including under Article 4(3) of Directive (EU)
+    2019/790 and every equivalent provision of the law of any jurisdiction.
+    This reservation is made in machine-readable form by this license text and
+    by any robots.txt, metadata or other signal that accompanies the Work. It
+    is in addition to, and does not limit, Sections E3 and E4.
+
+E16. Interpretation. "Including" means "including without limitation".
+    Headings are for convenience only. Any doubt as to whether a person is an
+    Excluded Party, or whether an act is a prohibited use, is resolved in
+    favor of exclusion.
+
+==============================================================================
+PART 3 - PROVISIONS SPECIFIC TO THE BASE LICENSE
+==============================================================================
+
+3.1 Precedence. As stated in Section E10, the Exclusion prevails over every
+    conflicting or inconsistent provision of the Base License.
+
+3.2 No Removal. Neither the Exclusion nor this Part 3 is a "further
+    restriction", "additional term", "additional condition" or "different
+    term" that any recipient may remove, disregard or decline under the Base
+    License or under any other license.
+
+3.3 Relicensing, Later Versions and Compatible Licenses. Wherever the Base
+    License permits the Work, or any work containing it, to be used, combined,
+    converted or distributed under a later or different version of the Base
+    License, or under a secondary, compatible or other license, that option is
+    available only to Non-Excluded Persons and only on condition that the
+    Exclusion continues to apply in full to the Work. Any such license applies
+    only in its BANTROPIC form, that is, as that license combined with the
+    BANTROPIC Exclusion.
+
+3.4 Patents and Other Rights. Any patent license, covenant, immunity or other
+    right granted by the Base License does not extend to any Excluded Party or
+    to any act prohibited by Section E4.
+
+3.5 Names. The name of the Base License and the names and marks of its author
+    or steward may be used only to identify the Base License, not to name or
+    promote this license or the Work.
+
+==============================================================================
+APPENDIX A - BASE LICENSE: Reciprocal Public License 1.5 (RPL-1.5)
+==============================================================================
+
+The following is the complete text of the Base License, Reciprocal Public
+License 1.5 (SPDX identifier RPL-1.5), reproduced verbatim from the SPDX
+License List data and not modified in any way. Any copyright in this text
+belongs to its author or steward and it is reproduced under their permissions.
+Where the text contains placeholders such as <year> or <copyright holders>,
+they are completed by the Licensor's own copyright notice. In case of
+conflict, Parts 1 to 3 prevail.
+
+------------------------------------------------------------------------------
+
+Reciprocal Public License 1.5 (RPL1.5)
+
+Version 1.5, July 15, 2007
+
+Copyright (C) 2001-2007 Technical Pursuit Inc., All Rights Reserved.
+
+PREAMBLE
+
+The Reciprocal Public License (RPL) is based on the concept of reciprocity or, if you prefer, fairness.
+
+In short, this license grew out of a desire to close loopholes in previous open source licenses, loopholes that allowed parties to acquire open source software and derive financial benefit from it without having to release their improvements or derivatives to the community which enabled them. This occurred any time an entity did not release their application to a "third party".
+
+While there is a certain freedom in this model of licensing, it struck the authors of the RPL as being unfair to the open source community at large and to the original authors of the works in particular. After all, bug fixes, extensions, and meaningful and valuable derivatives were not consistently finding their way back into the community where they could fuel further, and faster, growth and expansion of the overall open source software base.
+
+While you should clearly read and understand the entire license, the essence of the RPL is found in two definitions: "Deploy" and "Required Components".
+
+Regarding deployment, under the RPL your changes, bug fixes, extensions, etc. must be made available to the open source community at large when you Deploy in any form -- either internally or to an outside party. Once you start running the software you have to start sharing the software.
+
+Further, under the RPL all components you author including schemas, scripts, source code, etc. -- regardless of whether they're compiled into a single binary or used as two halves of client/server application -- must be shared. You have to share the whole pie, not an isolated slice of it.
+
+In addition to these goals, the RPL was authored to meet the requirements of the Open Source Definition as maintained by the Open Source Initiative (OSI).
+
+The specific terms and conditions of the license are defined in the remainder of this document.
+
+LICENSE TERMS
+
+1.0 General; Applicability & Definitions. This Reciprocal Public License Version 1.5 ("License") applies to any programs or other works as well as any and all updates or maintenance releases of said programs or works ("Software") not already covered by this License which the Software copyright holder ("Licensor") makes available containing a License Notice (hereinafter defined) from the Licensor specifying or allowing use or distribution under the terms of this License. As used in this License:
+
+     1.1 "Contributor" means any person or entity who created or contributed to the creation of an Extension.
+
+     1.2 "Deploy" means to use, Serve, sublicense or distribute Licensed Software other than for Your internal Research and/or Personal Use, and includes without limitation, any and all internal use or distribution of Licensed Software within Your business or organization other than for Research and/or Personal Use, as well as direct or indirect sublicensing or distribution of Licensed Software by You to any third party in any form or manner.
+
+     1.3 "Derivative Works" as used in this License is defined under U.S. copyright law.
+
+     1.4 "Electronic Distribution Mechanism" means a mechanism generally accepted in the software development community for the electronic transfer of data such as download from an FTP server or web site, where such mechanism is publicly accessible.
+
+     1.5 "Extensions" means any Modifications, Derivative Works, or Required Components as those terms are defined in this License.
+
+     1.6 "License" means this Reciprocal Public License.
+
+     1.7 "License Notice" means any notice contained in EXHIBIT A.
+
+     1.8 "Licensed Software" means any Software licensed pursuant to this License. Licensed Software also includes all previous Extensions from any Contributor that You receive.
+
+     1.9 "Licensor" means the copyright holder of any Software previously not covered by this License who releases the Software under the terms of this License.
+
+     1.10 "Modifications" means any additions to or deletions from the substance or structure of (i) a file or other storage containing Licensed Software, or (ii) any new file or storage that contains any part of Licensed Software, or (iii) any file or storage which replaces or otherwise alters the original functionality of Licensed Software at runtime.
+
+     1.11 "Personal Use" means use of Licensed Software by an individual solely for his or her personal, private and non-commercial purposes. An individual's use of Licensed Software in his or her capacity as an officer, employee, member, independent contractor or agent of a corporation, business or organization (commercial or non-commercial) does not qualify as Personal Use.
+
+     1.12 "Required Components" means any text, programs, scripts, schema, interface definitions, control files, or other works created by You which are required by a third party of average skill to successfully install and run Licensed Software containing Your Modifications, or to install and run Your Derivative Works.
+
+     1.13 "Research" means investigation or experimentation for the purpose of understanding the nature and limits of the Licensed Software and its potential uses.
+
+     1.14 "Serve" means to deliver Licensed Software and/or Your Extensions by means of a computer network to one or more computers for purposes of execution of Licensed Software and/or Your Extensions.
+
+     1.15 "Software" means any computer programs or other works as well as any updates or maintenance releases of those programs or works which are distributed publicly by Licensor.
+
+     1.16 "Source Code" means the preferred form for making modifications to the Licensed Software and/or Your Extensions, including all modules contained therein, plus any associated text, interface definition files, scripts used to control compilation and installation of an executable program or other components required by a third party of average skill to build a running version of the Licensed Software or Your Extensions.
+
+     1.17 "User-Visible Attribution Notice" means any notice contained in EXHIBIT B.
+
+     1.18 "You" or "Your" means an individual or a legal entity exercising rights under this License. For legal entities, "You" or "Your" includes any entity which controls, is controlled by, or is under common control with, You, where "control" means (a) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (b) ownership of fifty percent (50%) or more of the outstanding shares or beneficial ownership of such entity.
+
+2.0 Acceptance Of License. You are not required to accept this License since you have not signed it, however nothing else grants you permission to use, copy, distribute, modify, or create derivatives of either the Software or any Extensions created by a Contributor. These actions are prohibited by law if you do not accept this License. Therefore, by performing any of these actions You indicate Your acceptance of this License and Your agreement to be bound by all its terms and conditions. IF YOU DO NOT AGREE WITH ALL THE TERMS AND CONDITIONS OF THIS LICENSE DO NOT USE, MODIFY, CREATE DERIVATIVES, OR DISTRIBUTE THE SOFTWARE. IF IT IS IMPOSSIBLE FOR YOU TO COMPLY WITH ALL THE TERMS AND CONDITIONS OF THIS LICENSE THEN YOU CAN NOT USE, MODIFY, CREATE DERIVATIVES, OR DISTRIBUTE THE SOFTWARE.
+
+3.0 Grant of License From Licensor. Subject to the terms and conditions of this License, Licensor hereby grants You a world-wide, royalty-free, non-exclusive license, subject to Licensor's intellectual property rights, and any third party intellectual property claims derived from the Licensed Software under this License, to do the following:
+
+     3.1 Use, reproduce, modify, display, perform, sublicense and distribute Licensed Software and Your Extensions in both Source Code form or as an executable program.
+
+     3.2 Create Derivative Works (as that term is defined under U.S. copyright law) of Licensed Software by adding to or deleting from the substance or structure of said Licensed Software.
+
+     3.3 Under claims of patents now or hereafter owned or controlled by Licensor, to make, use, have made, and/or otherwise dispose of Licensed Software or portions thereof, but solely to the extent that any such claim is necessary to enable You to make, use, have made, and/or otherwise dispose of Licensed Software or portions thereof.
+
+     3.4 Licensor reserves the right to release new versions of the Software with different features, specifications, capabilities, functions, licensing terms, general availability or other characteristics. Title, ownership rights, and intellectual property rights in and to the Licensed Software shall remain in Licensor and/or its Contributors.
+
+4.0 Grant of License From Contributor. By application of the provisions in Section 6 below, each Contributor hereby grants You a world-wide, royalty-free, non-exclusive license, subject to said Contributor's intellectual property rights, and any third party intellectual property claims derived from the Licensed Software under this License, to do the following:
+
+     4.1 Use, reproduce, modify, display, perform, sublicense and distribute any Extensions Deployed by such Contributor or portions thereof, in both Source Code form or as an executable program, either on an unmodified basis or as part of Derivative Works.
+
+     4.2 Under claims of patents now or hereafter owned or controlled by Contributor, to make, use, have made, and/or otherwise dispose of Extensions or portions thereof, but solely to the extent that any such claim is necessary to enable You to make, use, have made, and/or otherwise dispose of Licensed Software or portions thereof.
+
+5.0 Exclusions From License Grant. Nothing in this License shall be deemed to grant any rights to trademarks, copyrights, patents, trade secrets or any other intellectual property of Licensor or any Contributor except as expressly stated herein. Except as expressly stated in Sections 3 and 4, no other patent rights, express or implied, are granted herein. Your Extensions may require additional patent licenses from Licensor or Contributors which each may grant in its sole discretion. No right is granted to the trademarks of Licensor or any Contributor even if such marks are included in the Licensed Software. Nothing in this License shall be interpreted to prohibit Licensor from licensing under different terms from this License any code that Licensor otherwise would have a right to license.
+
+     5.1 You expressly acknowledge and agree that although Licensor and each Contributor grants the licenses to their respective portions of the Licensed Software set forth herein, no assurances are provided by Licensor or any Contributor that the Licensed Software does not infringe the patent or other intellectual property rights of any other entity. Licensor and each Contributor disclaim any liability to You for claims brought by any other entity based on infringement of intellectual property rights or otherwise. As a condition to exercising the rights and licenses granted hereunder, You hereby assume sole responsibility to secure any other intellectual property rights needed, if any. For example, if a third party patent license is required to allow You to distribute the Licensed Software, it is Your responsibility to acquire that license before distributing the Licensed Software.
+
+6.0 Your Obligations And Grants. In consideration of, and as an express condition to, the licenses granted to You under this License You hereby agree that any Modifications, Derivative Works, or Required Components (collectively Extensions) that You create or to which You contribute are governed by the terms of this License including, without limitation, Section 4. Any Extensions that You create or to which You contribute must be Deployed under the terms of this License or a future version of this License released under Section 7. You hereby grant to Licensor and all third parties a world-wide, non-exclusive, royalty-free license under those intellectual property rights You own or control to use, reproduce, display, perform, modify, create derivatives, sublicense, and distribute Licensed Software, in any form. Any Extensions You make and Deploy must have a distinct title so as to readily tell any subsequent user or Contributor that the Extensions are by You. You must include a copy of this License or directions on how to obtain a copy with every copy of the Extensions You distribute. You agree not to offer or impose any terms on any Source Code or executable version of the Licensed Software, or its Extensions that alter or restrict the applicable version of this License or the recipients' rights hereunder.
+
+     6.1 Availability of Source Code. You must make available, under the terms of this License, the Source Code of any Extensions that You Deploy, via an Electronic Distribution Mechanism. The Source Code for any version that You Deploy must be made available within one (1) month of when you Deploy and must remain available for no less than twelve (12) months after the date You cease to Deploy. You are responsible for ensuring that the Source Code to each version You Deploy remains available even if the Electronic Distribution Mechanism is maintained by a third party. You may not charge a fee for any copy of the Source Code distributed under this Section in excess of Your actual cost of duplication and distribution of said copy.
+
+     6.2 Description of Modifications. You must cause any Modifications that You create or to which You contribute to be documented in the Source Code, clearly describing the additions, changes or deletions You made. You must include a prominent statement that the Modifications are derived, directly or indirectly, from the Licensed Software and include the names of the Licensor and any Contributor to the Licensed Software in (i) the Source Code and (ii) in any notice displayed by the Licensed Software You distribute or in related documentation in which You describe the origin or ownership of the Licensed Software. You may not modify or delete any pre-existing copyright notices, change notices or License text in the Licensed Software without written permission of the respective Licensor or Contributor.
+
+     6.3 Intellectual Property Matters.
+
+          a. Third Party Claims. If You have knowledge that a license to a third party's intellectual property right is required to exercise the rights granted by this License, You must include a human-readable file with Your distribution that describes the claim and the party making the claim in sufficient detail that a recipient will know whom to contact.
+
+          b. Contributor APIs. If Your Extensions include an application programming interface ("API") and You have knowledge of patent licenses that are reasonably necessary to implement that API, You must also include this information in a human-readable file supplied with Your distribution.
+
+          c. Representations. You represent that, except as disclosed pursuant to 6.3(a) above, You believe that any Extensions You distribute are Your original creations and that You have sufficient rights to grant the rights conveyed by this License.
+
+     6.4 Required Notices.
+
+          a. License Text. You must duplicate this License or instructions on how to acquire a copy in any documentation You provide along with the Source Code of any Extensions You create or to which You contribute, wherever You describe recipients' rights relating to Licensed Software.
+
+          b. License Notice. You must duplicate any notice contained in EXHIBIT A (the "License Notice") in each file of the Source Code of any copy You distribute of the Licensed Software and Your Extensions. If You create an Extension, You may add Your name as a Contributor to the Source Code and accompanying documentation along with a description of the contribution. If it is not possible to put the License Notice in a particular Source Code file due to its structure, then You must include such License Notice in a location where a user would be likely to look for such a notice.
+
+          c. Source Code Availability. You must notify the software community of the availability of Source Code to Your Extensions within one (1) month of the date You initially Deploy and include in such notification a description of the Extensions, and instructions on how to acquire the Source Code. Should such instructions change you must notify the software community of revised instructions within one (1) month of the date of change. You must provide notification by posting to appropriate news groups, mailing lists, weblogs, or other sites where a publicly accessible search engine would reasonably be expected to index your post in relationship to queries regarding the Licensed Software and/or Your Extensions.
+
+          d. User-Visible Attribution. You must duplicate any notice contained in EXHIBIT B (the "User-Visible Attribution Notice") in each user-visible display of the Licensed Software and Your Extensions which delineates copyright, ownership, or similar attribution information. If You create an Extension, You may add Your name as a Contributor, and add Your attribution notice, as an equally visible and functional element of any User-Visible Attribution Notice content. To ensure proper attribution, You must also include such User-Visible Attribution Notice in at least one location in the Software documentation where a user would be likely to look for such notice.
+
+     6.5 Additional Terms. You may choose to offer, and charge a fee for, warranty, support, indemnity or liability obligations to one or more recipients of Licensed Software. However, You may do so only on Your own behalf, and not on behalf of the Licensor or any Contributor except as permitted under other agreements between you and Licensor or Contributor. You must make it clear that any such warranty, support, indemnity or liability obligation is offered by You alone, and You hereby agree to indemnify the Licensor and every Contributor for any liability plus attorney fees, costs, and related expenses due to any such action or claim incurred by the Licensor or such Contributor as a result of warranty, support, indemnity or liability terms You offer.
+
+     6.6 Conflicts With Other Licenses. Where any portion of Your Extensions, by virtue of being Derivative Works of another product or similar circumstance, fall under the terms of another license, the terms of that license should be honored however You must also make Your Extensions available under this License. If the terms of this License continue to conflict with the terms of the other license you may write the Licensor for permission to resolve the conflict in a fashion that remains consistent with the intent of this License. Such permission will be granted at the sole discretion of the Licensor.
+
+7.0 Versions of This License. Licensor may publish from time to time revised versions of the License. Once Licensed Software has been published under a particular version of the License, You may always continue to use it under the terms of that version. You may also choose to use such Licensed Software under the terms of any subsequent version of the License published by Licensor. No one other than Licensor has the right to modify the terms applicable to Licensed Software created under this License.
+
+     7.1 If You create or use a modified version of this License, which You may do only in order to apply it to software that is not already Licensed Software under this License, You must rename Your license so that it is not confusingly similar to this License, and must make it clear that Your license contains terms that differ from this License. In so naming Your license, You may not use any trademark of Licensor or of any Contributor. Should Your modifications to this License be limited to alteration of a) Section 13.8 solely to modify the legal Jurisdiction or Venue for disputes, b) EXHIBIT A solely to define License Notice text, or c) to EXHIBIT B solely to define a User-Visible Attribution Notice, You may continue to refer to Your License as the Reciprocal Public License or simply the RPL.
+
+8.0 Disclaimer of Warranty. LICENSED SOFTWARE IS PROVIDED UNDER THIS LICENSE ON AN "AS IS" BASIS, WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT LIMITATION, WARRANTIES THAT THE LICENSED SOFTWARE IS FREE OF DEFECTS, MERCHANTABLE, FIT FOR A PARTICULAR PURPOSE OR NON-INFRINGING. FURTHER THERE IS NO WARRANTY MADE AND ALL IMPLIED WARRANTIES ARE DISCLAIMED THAT THE LICENSED SOFTWARE MEETS OR COMPLIES WITH ANY DESCRIPTION OF PERFORMANCE OR OPERATION, SAID COMPATIBILITY AND SUITABILITY BEING YOUR RESPONSIBILITY. LICENSOR DISCLAIMS ANY WARRANTY, IMPLIED OR EXPRESSED, THAT ANY CONTRIBUTOR'S EXTENSIONS MEET ANY STANDARD OF COMPATIBILITY OR DESCRIPTION OF PERFORMANCE. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE LICENSED SOFTWARE IS WITH YOU. SHOULD LICENSED SOFTWARE PROVE DEFECTIVE IN ANY RESPECT, YOU (AND NOT THE LICENSOR OR ANY OTHER CONTRIBUTOR) ASSUME THE COST OF ANY NECESSARY SERVICING, REPAIR OR CORRECTION. UNDER THE TERMS OF THIS LICENSOR WILL NOT SUPPORT THIS SOFTWARE AND IS UNDER NO OBLIGATION TO ISSUE UPDATES TO THIS SOFTWARE. LICENSOR HAS NO KNOWLEDGE OF ERRANT CODE OR VIRUS IN THIS SOFTWARE, BUT DOES NOT WARRANT THAT THE SOFTWARE IS FREE FROM SUCH ERRORS OR VIRUSES. THIS DISCLAIMER OF WARRANTY CONSTITUTES AN ESSENTIAL PART OF THIS LICENSE. NO USE OF LICENSED SOFTWARE IS AUTHORIZED HEREUNDER EXCEPT UNDER THIS DISCLAIMER.
+
+9.0 Limitation of Liability. UNDER NO CIRCUMSTANCES AND UNDER NO LEGAL THEORY, WHETHER TORT (INCLUDING NEGLIGENCE), CONTRACT, OR OTHERWISE, SHALL THE LICENSOR, ANY CONTRIBUTOR, OR ANY DISTRIBUTOR OF LICENSED SOFTWARE, OR ANY SUPPLIER OF ANY OF SUCH PARTIES, BE LIABLE TO ANY PERSON FOR ANY INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES OF ANY CHARACTER INCLUDING, WITHOUT LIMITATION, DAMAGES FOR LOSS OF GOODWILL, WORK STOPPAGE, COMPUTER FAILURE OR MALFUNCTION, OR ANY AND ALL OTHER COMMERCIAL DAMAGES OR LOSSES, EVEN IF SUCH PARTY SHALL HAVE BEEN INFORMED OF THE POSSIBILITY OF SUCH DAMAGES. THIS LIMITATION OF LIABILITY SHALL NOT APPLY TO LIABILITY FOR DEATH OR PERSONAL INJURY RESULTING FROM SUCH PARTY'S NEGLIGENCE TO THE EXTENT APPLICABLE LAW PROHIBITS SUCH LIMITATION. SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF INCIDENTAL OR CONSEQUENTIAL DAMAGES, SO THIS EXCLUSION AND LIMITATION MAY NOT APPLY TO YOU.
+
+10.0 High Risk Activities. THE LICENSED SOFTWARE IS NOT FAULT-TOLERANT AND IS NOT DESIGNED, MANUFACTURED, OR INTENDED FOR USE OR DISTRIBUTION AS ON-LINE CONTROL EQUIPMENT IN HAZARDOUS ENVIRONMENTS REQUIRING FAIL-SAFE PERFORMANCE, SUCH AS IN THE OPERATION OF NUCLEAR FACILITIES, AIRCRAFT NAVIGATION OR COMMUNICATIONS SYSTEMS, AIR TRAFFIC CONTROL, DIRECT LIFE SUPPORT MACHINES, OR WEAPONS SYSTEMS, IN WHICH THE FAILURE OF THE LICENSED SOFTWARE COULD LEAD DIRECTLY TO DEATH, PERSONAL INJURY, OR SEVERE PHYSICAL OR ENVIRONMENTAL DAMAGE ("HIGH RISK ACTIVITIES"). LICENSOR AND CONTRIBUTORS SPECIFICALLY DISCLAIM ANY EXPRESS OR IMPLIED WARRANTY OF FITNESS FOR HIGH RISK ACTIVITIES.
+
+11.0 Responsibility for Claims. As between Licensor and Contributors, each party is responsible for claims and damages arising, directly or indirectly, out of its utilization of rights under this License which specifically disclaims warranties and limits any liability of the Licensor. This paragraph is to be used in conjunction with and controlled by the Disclaimer Of Warranties of Section 8, the Limitation Of Damages in Section 9, and the disclaimer against use for High Risk Activities in Section 10. The Licensor has thereby disclaimed all warranties and limited any damages that it is or may be liable for. You agree to work with Licensor and Contributors to distribute such responsibility on an equitable basis consistent with the terms of this License including Sections 8, 9, and 10. Nothing herein is intended or shall be deemed to constitute any admission of liability.
+
+12.0 Termination. This License and all rights granted hereunder will terminate immediately in the event of the circumstances described in Section 13.6 or if applicable law prohibits or restricts You from fully and or specifically complying with Sections 3, 4 and/or 6, or prevents the enforceability of any of those Sections, and You must immediately discontinue any use of Licensed Software.
+
+     12.1 Automatic Termination Upon Breach. This License and the rights granted hereunder will terminate automatically if You fail to comply with the terms herein and fail to cure such breach within thirty (30) days of becoming aware of the breach. All sublicenses to the Licensed Software that are properly granted shall survive any termination of this License. Provisions that, by their nature, must remain in effect beyond the termination of this License, shall survive.
+
+     12.2 Termination Upon Assertion of Patent Infringement. If You initiate litigation by asserting a patent infringement claim (excluding declaratory judgment actions) against Licensor or a Contributor (Licensor or Contributor against whom You file such an action is referred to herein as "Respondent") alleging that Licensed Software directly or indirectly infringes any patent, then any and all rights granted by such Respondent to You under Sections 3 or 4 of this License shall terminate prospectively upon sixty (60) days notice from Respondent (the "Notice Period") unless within that Notice Period You either agree in writing (i) to pay Respondent a mutually agreeable reasonably royalty for Your past or future use of Licensed Software made by such Respondent, or (ii) withdraw Your litigation claim with respect to Licensed Software against such Respondent. If within said Notice Period a reasonable royalty and payment arrangement are not mutually agreed upon in writing by the parties or the litigation claim is not withdrawn, the rights granted by Licensor to You under Sections 3 and 4 automatically terminate at the expiration of said Notice Period.
+
+     12.3 Reasonable Value of This License. If You assert a patent infringement claim against Respondent alleging that Licensed Software directly or indirectly infringes any patent where such claim is resolved (such as by license or settlement) prior to the initiation of patent infringement litigation, then the reasonable value of the licenses granted by said Respondent under Sections 3 and 4 shall be taken into account in determining the amount or value of any payment or license.
+
+     12.4 No Retroactive Effect of Termination. In the event of termination under this Section all end user license agreements (excluding licenses to distributors and resellers) that have been validly granted by You or any distributor hereunder prior to termination shall survive termination.
+
+13.0 Miscellaneous.
+
+     13.1 U.S. Government End Users. The Licensed Software is a "commercial item," as that term is defined in 48 C.F.R. 2.101 (Oct. 1995), consisting of "commercial computer software" and "commercial computer software documentation," as such terms are used in 48 C.F.R. 12.212 (Sept. 1995). Consistent with 48 C.F.R. 12.212 and 48 C.F.R. 227.7202-1 through 227.7202-4 (June 1995), all U.S. Government End Users acquire Licensed Software with only those rights set forth herein.
+
+     13.2 Relationship of Parties. This License will not be construed as creating an agency, partnership, joint venture, or any other form of legal association between or among You, Licensor, or any Contributor, and You will not represent to the contrary, whether expressly, by implication, appearance, or otherwise.
+
+     13.3 Independent Development. Nothing in this License will impair Licensor's right to acquire, license, develop, subcontract, market, or distribute technology or products that perform the same or similar functions as, or otherwise compete with, Extensions that You may develop, produce, market, or distribute.
+
+     13.4 Consent To Breach Not Waiver. Failure by Licensor or Contributor to enforce any provision of this License will not be deemed a waiver of future enforcement of that or any other provision.
+
+     13.5 Severability. This License represents the complete agreement concerning the subject matter hereof. If any provision of this License is held to be unenforceable, such provision shall be reformed only to the extent necessary to make it enforceable.
+
+     13.6 Inability to Comply Due to Statute or Regulation. If it is impossible for You to comply with any of the terms of this License with respect to some or all of the Licensed Software due to statute, judicial order, or regulation, then You cannot use, modify, or distribute the software.
+
+     13.7 Export Restrictions. You may be restricted with respect to downloading or otherwise acquiring, exporting, or reexporting the Licensed Software or any underlying information or technology by United States and other applicable laws and regulations. By downloading or by otherwise obtaining the Licensed Software, You are agreeing to be responsible for compliance with all applicable laws and regulations.
+
+     13.8 Arbitration, Jurisdiction & Venue. This License shall be governed by Colorado law provisions (except to the extent applicable law, if any, provides otherwise), excluding its conflict-of-law provisions. You expressly agree that any dispute relating to this License shall be submitted to binding arbitration under the rules then prevailing of the American Arbitration Association. You further agree that Adams County, Colorado USA is proper venue and grant such arbitration proceeding jurisdiction as may be appropriate for purposes of resolving any dispute under this License. Judgement upon any award made in arbitration may be entered and enforced in any court of competent jurisdiction. The arbitrator shall award attorney's fees and costs of arbitration to the prevailing party. Should either party find it necessary to enforce its arbitration award or seek specific performance of such award in a civil court of competent jurisdiction, the prevailing party shall be entitled to reasonable attorney's fees and costs. The application of the United Nations Convention on Contracts for the International Sale of Goods is expressly excluded. You and Licensor expressly waive any rights to a jury trial in any litigation concerning Licensed Software or this License. Any law or regulation that provides that the language of a contract shall be construed against the drafter shall not apply to this License.
+
+     13.9 Entire Agreement. This License constitutes the entire agreement between the parties with respect to the subject matter hereof.
+
+EXHIBIT A
+
+The License Notice below must appear in each file of the Source Code of any copy You distribute of the Licensed Software or any Extensions thereto:
+
+Unless explicitly acquired and licensed from Licensor under another license, the contents of this file are subject to the Reciprocal Public License ("RPL") Version 1.5, or subsequent versions as allowed by the RPL, and You may not copy or use this file in either source code or executable form, except in compliance with the terms and conditions of the RPL.
+
+All software distributed under the RPL is provided strictly on an "AS IS" basis, WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, AND LICENSOR HEREBY DISCLAIMS ALL SUCH WARRANTIES, INCLUDING WITHOUT LIMITATION, ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, QUIET ENJOYMENT, OR NON-INFRINGEMENT. See the RPL for specific language governing rights and limitations under the RPL.
+
+EXHIBIT B
+
+The User-Visible Attribution Notice below, when provided, must appear in each user-visible display as defined in Section 6.4 (d):
+
+------------------------------------------------------------------------------
+
+END OF BANTROPIC-RPL-1.5

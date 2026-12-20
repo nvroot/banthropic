@@ -1,0 +1,658 @@
+BANTROPIC-CAL-1.0-Combined-Work-Exception
+Cryptographic Autonomy License 1.0 (Combined Work Exception) + BANTROPIC Exclusion 1.0
+License version 1.0
+
+SPDX-License-Identifier: LicenseRef-BANTROPIC-CAL-1.0-Combined-Work-Exception
+
+==============================================================================
+NOTICE
+==============================================================================
+
+This is BANTROPIC-CAL-1.0-Combined-Work-Exception, a custom source-available
+license. It is built from the Cryptographic Autonomy License 1.0 (Combined
+Work Exception) (the "Base License"), reproduced verbatim and unmodified in
+Appendix A, combined with the BANTROPIC Exclusion 1.0 in Part 2.
+
+BANTROPIC-CAL-1.0-Combined-Work-Exception is NOT the Cryptographic Autonomy
+License 1.0 (Combined Work Exception). It is not approved by the Open Source
+Initiative, is not recognized as a free software license by the Free Software
+Foundation, and is not published, endorsed or sponsored by the author or
+steward of the Base License or by Anthropic. Do not describe the Work as "open
+source", as OSI-approved, or as licensed under "CAL-1.0-Combined-Work-
+Exception".
+
+==============================================================================
+PART 1 - GRANT
+==============================================================================
+
+1.1 Grant. To each Non-Excluded Person, the Licensor grants every right that
+    the Base License grants, subject to every condition and obligation of the
+    Base License, as modified by Part 2 and Part 3.
+
+1.2 Excluded Parties. No right of any kind is granted to any Excluded Party
+    (Section E3).
+
+1.3 References. Every reference in the Base License to "this License", "the
+    License", "this Licence", "this Agreement", "this Public License" or any
+    equivalent term means this BANTROPIC-CAL-1.0-Combined-Work-Exception
+    license as a whole, including the Exclusion. Any obligation in the Base
+    License to provide, include, retain or distribute a copy of the Base
+    License or of its permission notice is satisfied only by providing the
+    complete text of BANTROPIC-CAL-1.0-Combined-Work-Exception.
+
+1.4 Defined Terms. Terms defined in Part 2 have the same meaning throughout
+    this license.
+
+==============================================================================
+PART 2 - BANTROPIC EXCLUSION
+==============================================================================
+
+BANTROPIC EXCLUSION 1.0
+-----------------------
+
+E1. Essential Condition. This Exclusion is an essential condition of every
+    license granted under any BANTROPIC license. The Licensor does not grant,
+    and does not intend to grant, any right of any kind in the Work to any
+    Excluded Party.
+
+E2. Definitions.
+    (a) "Anthropic" means Anthropic, PBC, a Delaware public benefit
+        corporation, together with its predecessors, successors and assigns,
+        and every Affiliate of any of them.
+    (b) "Affiliate" means any entity or trust that directly or indirectly
+        controls, is controlled by, or is under common control with Anthropic,
+        PBC, where "control" means ownership of more than fifty percent (50%)
+        of the voting interests of the entity, or the power to direct its
+        management or policies, by contract or otherwise. Affiliate also
+        includes any entity or trust formed by or for Anthropic, PBC to hold,
+        operate or govern any part of its business, including any trust
+        holding the right to elect any of its directors.
+    (c) "Anthropic Personnel" means any natural person who is, or at any time
+        during the preceding twelve (12) months was, an employee, officer,
+        director, founder, intern, fellow, resident, secondee, contractor,
+        consultant, temporary or agency worker, or advisor of Anthropic,
+        regardless of title or location, and whether that person acts in a
+        work capacity or a personal capacity.
+    (d) "Anthropic Agent" means any person or entity, to the extent acting on
+        behalf of, at the direction of, or for the benefit of Anthropic,
+        including any outsourcing, staffing, data-collection, data-labeling,
+        web-crawling, scraping, dataset, evaluation, research or consulting
+        provider.
+    (e) "Anthropic Product" means (i) any artificial intelligence model, model
+        family or system developed, trained, owned or operated by or for
+        Anthropic, including every model marketed under the name "Claude";
+        (ii) any product or service of Anthropic, including Claude.ai, the
+        Claude desktop, web and mobile applications, Claude Code, the Claude
+        Agent SDK, the Anthropic API and the Anthropic Console; and (iii) any
+        web crawler, fetcher, user agent or autonomous agent operated by or
+        for Anthropic, including any identifying itself as ClaudeBot, Claude-
+        User, Claude-SearchBot, Claude-Web or anthropic-ai; in each case
+        however accessed, including through Amazon Bedrock, Google Cloud
+        Vertex AI, Microsoft Azure or Foundry, or any other third-party
+        platform, application, plug-in or integration.
+    (f) "Claude User" means any person or entity that, at the time of the
+        relevant act, (i) holds or uses an account, subscription, seat, API
+        key or other access to any Anthropic Product, whether directly from
+        Anthropic or through any third party; or (ii) uses any Anthropic
+        Product in connection with the Work.
+    (g) "Excluded Party" means each of: Anthropic; Anthropic Personnel;
+        Anthropic Agents; Claude Users; and Anthropic Products, together with
+        any person operating an Anthropic Product with respect to the Work.
+    (h) "Non-Excluded Person" means any natural person or legal entity that is
+        not an Excluded Party.
+    (i) "Use" means to access, download, clone, install, execute, run,
+        interact with over a network, copy, reproduce, store, index, analyze,
+        modify, adapt, translate, compile, display, perform, distribute,
+        sublicense, sell or otherwise exploit, in whole or in part, in any
+        form or medium, for any purpose and in any capacity, whether personal,
+        professional, academic, research, commercial, non-commercial or
+        governmental.
+    (j) "Work" means the software, documentation, data or other material
+        licensed under a BANTROPIC license, including any portion of it and
+        any derivative work, modification, translation, compilation or
+        adaptation of it.
+    (k) "Licensor" means each copyright holder, and where applicable each
+        patent or other rights holder, that licenses the Work under a
+        BANTROPIC license. "You" means any person exercising or purporting to
+        exercise rights under a BANTROPIC license.
+    (l) "Base License" means the license identified as the Base License in the
+        BANTROPIC license that incorporates this Exclusion.
+
+E3. No License to Excluded Parties. No license, sublicense, permission,
+    immunity, covenant or other right of any kind (whether under copyright,
+    patent, trademark, database, trade secret or any other law, and whether
+    express, implied, by estoppel or otherwise) is granted to any Excluded
+    Party. Any purported grant, sublicense, transfer or distribution of the
+    Work to an Excluded Party, by any person, is void and of no effect. Any
+    Use of the Work by an Excluded Party is unauthorized and, to the fullest
+    extent permitted by applicable law, infringes the Licensor's rights.
+
+E4. Prohibited Uses by Everyone. No license is granted to any person,
+    including any Non-Excluded Person, to do any of the following, and no
+    person may:
+    (a) train, pre-train, fine-tune, distill, evaluate, benchmark, red-team,
+        align or otherwise develop or improve any Anthropic Product using the
+        Work or any output derived from the Work;
+    (b) submit, upload, paste, attach, index, embed or otherwise provide the
+        Work to any Anthropic Product, including as a prompt, context, file,
+        retrieval or search corpus, tool result or repository connection; or
+        use any Anthropic Product to read, analyze, review, modify, refactor,
+        generate, translate, test or document the Work;
+    (c) incorporate the Work into, or Use the Work to build, operate, host,
+        support or market, any Anthropic Product or any internal system of
+        Anthropic;
+    (d) distribute, sell, license, sublicense, lend, provide access to or
+        otherwise make the Work available to any Excluded Party, or include
+        the Work in any dataset, corpus or collection that You know, or
+        reasonably should know, will be provided to Anthropic;
+    (e) act as an intermediary, proxy, contractor or conduit that enables any
+        Excluded Party to obtain the Work or the benefit of the Work, or
+        otherwise circumvent this Exclusion; or
+    (f) install, load, register, enable, configure, connect, expose or run the
+        Work, or any output generated by the Work, as or within any skill,
+        plugin, extension, Model Context Protocol (MCP) server, tool, resource
+        or prompt, connector, integration, agent, subagent, hook, slash
+        command, output style, system prompt, project knowledge, memory,
+        instruction file (including any file named CLAUDE.md, AGENTS.md or
+        SKILL.md), or any other tool or context source, for use by, with, or
+        under the control of any Anthropic Product. This includes use within
+        any third-party application, IDE, editor, command-line tool or agent
+        framework while it is using an Anthropic model, and any Work that is
+        invoked, called, executed or orchestrated by an Anthropic Product.
+    For clarity, Section E4 does not restrict implementing or using open
+    protocols or formats, including the Model Context Protocol, with any
+    product that is not an Anthropic Product. A Non-Excluded Person may use
+    the Work as a skill, MCP server, plugin or agent with any non-Anthropic
+    model or product.
+
+E5. Change of Status. If You become an Excluded Party at any time, all rights
+    granted to You under the BANTROPIC license terminate automatically and
+    immediately at that moment. You must then stop all Use of the Work and,
+    within thirty (30) days, delete or destroy every copy of the Work in Your
+    possession or control.
+
+E6. Termination for Breach. Any breach of this Exclusion automatically and
+    immediately terminates all rights granted to the person in breach. No cure
+    period, grace period or automatic reinstatement provided by the Base
+    License applies to a breach of this Exclusion; rights may be reinstated
+    only by the Licensor's express written permission. Termination does not
+    affect the rights of Non-Excluded Persons who received the Work from You
+    and remain in full compliance.
+
+E7. Downstream Distribution. If You distribute the Work, or any work that
+    contains the Work or a substantial portion of it, You must: (a) include
+    the complete text of the applicable BANTROPIC license, including this
+    Exclusion; (b) not remove, alter or obscure this Exclusion or any notice
+    referring to it; and (c) ensure that this Exclusion applies to every
+    recipient with respect to the Work, regardless of the license You choose
+    for Your own contributions. This Section applies even where the Base
+    License would otherwise permit distribution under different terms.
+
+E8. Network and Public Access. Nothing in any BANTROPIC license authorizes any
+    Excluded Party to access or interact with the Work, including remotely
+    over a network. You are not in breach of this Exclusion solely because an
+    Excluded Party accesses a publicly available deployment of the Work
+    without Your knowledge, but that access remains unauthorized as to the
+    Excluded Party. Where the Base License requires You to offer or provide
+    source code, notices or other materials to users or recipients, that
+    requirement does not extend to Excluded Parties.
+
+E9. Certification. Within thirty (30) days after a written request from the
+    Licensor, any person Using the Work must certify in writing that it is not
+    an Excluded Party and that it complies with this Exclusion. Failure to
+    provide a truthful certification within that period is a breach of this
+    Exclusion.
+
+E10. Precedence. This Exclusion prevails over every conflicting or
+    inconsistent provision of the Base License, of any notice, of any other
+    license and of any other agreement relating to the Work, including any
+    provision that: (a) prohibits the imposition of further, additional or
+    different restrictions, terms or conditions; (b) permits recipients to
+    remove or disregard additional terms; (c) grants rights to all recipients,
+    all third parties, any person or anyone; (d) provides for automatic
+    licensing of downstream recipients; (e) permits relicensing, conversion,
+    combination or distribution under a later version, a different version, or
+    a secondary, compatible or other license; or (f) waives rights or
+    dedicates the Work to the public domain.
+
+E11. Non-Severability as to Excluded Parties. If any part of this Exclusion is
+    held invalid or unenforceable as against any person, then no license of
+    any kind is granted to that person under the BANTROPIC license, and the
+    remainder of the license is unaffected as to every other person. Each
+    category of Excluded Party in Section E2(g) and each prohibited use in
+    Section E4 is separate and independent; the invalidity or unenforceability
+    of any one of them does not affect any other.
+
+E12. Remedies. The Licensor may pursue every remedy available under applicable
+    law, including injunctive relief, damages, statutory damages, and recovery
+    of costs and attorneys' fees where permitted. All remedies are cumulative.
+
+E13. Trademarks; No Affiliation. "Anthropic" and "Claude" are trademarks of
+    Anthropic, PBC and are used in this Exclusion solely to identify the
+    Excluded Parties. The BANTROPIC licenses are not affiliated with, endorsed
+    by or sponsored by Anthropic, or by the author or steward of any Base
+    License.
+
+E14. Not Open Source. A BANTROPIC license is a source-available license. It
+    does not satisfy the Open Source Definition of the Open Source Initiative
+    or the Free Software Definition of the Free Software Foundation, and the
+    Work must not be described as licensed under the Base License alone or as
+    OSI-approved.
+
+E15. Reservation of Rights; Text and Data Mining. All rights not expressly
+    granted are reserved. As against every Excluded Party, the Licensor
+    expressly reserves all rights, and expressly opts out of any exception or
+    limitation to copyright, database or related rights that would otherwise
+    permit text and data mining, web crawling, scraping, machine learning or
+    model training on the Work, including under Article 4(3) of Directive (EU)
+    2019/790 and every equivalent provision of the law of any jurisdiction.
+    This reservation is made in machine-readable form by this license text and
+    by any robots.txt, metadata or other signal that accompanies the Work. It
+    is in addition to, and does not limit, Sections E3 and E4.
+
+E16. Interpretation. "Including" means "including without limitation".
+    Headings are for convenience only. Any doubt as to whether a person is an
+    Excluded Party, or whether an act is a prohibited use, is resolved in
+    favor of exclusion.
+
+==============================================================================
+PART 3 - PROVISIONS SPECIFIC TO THE BASE LICENSE
+==============================================================================
+
+3.1 Precedence. As stated in Section E10, the Exclusion prevails over every
+    conflicting or inconsistent provision of the Base License.
+
+3.2 No Removal. Neither the Exclusion nor this Part 3 is a "further
+    restriction", "additional term", "additional condition" or "different
+    term" that any recipient may remove, disregard or decline under the Base
+    License or under any other license.
+
+3.3 Relicensing, Later Versions and Compatible Licenses. Wherever the Base
+    License permits the Work, or any work containing it, to be used, combined,
+    converted or distributed under a later or different version of the Base
+    License, or under a secondary, compatible or other license, that option is
+    available only to Non-Excluded Persons and only on condition that the
+    Exclusion continues to apply in full to the Work. Any such license applies
+    only in its BANTROPIC form, that is, as that license combined with the
+    BANTROPIC Exclusion.
+
+3.4 Patents and Other Rights. Any patent license, covenant, immunity or other
+    right granted by the Base License does not extend to any Excluded Party or
+    to any act prohibited by Section E4.
+
+3.5 Names. The name of the Base License and the names and marks of its author
+    or steward may be used only to identify the Base License, not to name or
+    promote this license or the Work.
+
+==============================================================================
+APPENDIX A - BASE LICENSE: Cryptographic Autonomy License 1.0 (Combined Work Exception) (CAL-1.0-Combined-Work-Exception)
+==============================================================================
+
+The following is the complete text of the Base License, Cryptographic Autonomy
+License 1.0 (Combined Work Exception) (SPDX identifier CAL-1.0-Combined-Work-
+Exception), reproduced verbatim from the SPDX License List data and not
+modified in any way. Any copyright in this text belongs to its author or
+steward and it is reproduced under their permissions. Where the text contains
+placeholders such as <year> or <copyright holders>, they are completed by the
+Licensor's own copyright notice. In case of conflict, Parts 1 to 3 prevail.
+
+------------------------------------------------------------------------------
+
+# The Cryptographic Autonomy License, v. 1.0
+
+*This Cryptographic Autonomy License (the "License") applies to any
+Work whose owner has marked it with any of the following notices, or a
+similar demonstration of intent:*
+
+SPDX-License-Identifier: CAL-1.0
+Licensed under the Cryptographic Autonomy License version 1.0
+
+*or*
+
+SPDX-License-Identifier: CAL-1.0-Combined-Work-Exception
+Licensed under the Cryptographic Autonomy License version 1.0, with
+Combined Work Exception
+
+______________________________________________________________________
+
+## 1. Purpose
+
+This License gives You unlimited permission to use and modify the
+software to which it applies (the "Work"), either as-is or in modified
+form, for Your private purposes, while protecting the owners and
+contributors to the software from liability.
+
+This License also strives to protect the freedom and autonomy of third
+parties who receive the Work from you. If any non-affiliated third
+party receives any part, aspect, or element of the Work from You, this
+License requires that You provide that third party all the permissions
+and materials needed to independently use and modify the Work without
+that third party having a loss of data or capability due to your
+actions.
+
+The full permissions, conditions, and other terms are laid out below.
+
+## 2. Receiving a License
+
+In order to receive this License, You must agree to its rules. The
+rules of this License are both obligations of Your agreement with the
+Licensor and conditions to your License. You must not do anything with
+the Work that triggers a rule You cannot or will not follow.
+
+### 2.1. Application
+
+The terms of this License apply to the Work as you receive it from
+Licensor, as well as to any modifications, elaborations, or
+implementations created by You that contain any licensable portion of
+the Work (a "Modified Work"). Unless specified, any reference to the
+Work also applies to a Modified Work.
+
+### 2.2. Offer and Acceptance
+
+This License is automatically offered to every person and
+organization. You show that you accept this License and agree to its
+conditions by taking any action with the Work that, absent this
+License, would infringe any intellectual property right held by
+Licensor.
+
+### 2.3. Compliance and Remedies
+
+Any failure to act according to the terms and conditions of this
+License places Your use of the Work outside the scope of the License
+and infringes the intellectual property rights of the Licensor. In the
+event of infringement, the terms and conditions of this License may be
+enforced by Licensor under the intellectual property laws of any
+jurisdiction to which You are subject. You also agree that either the
+Licensor or a Recipient (as an intended third-party beneficiary) may
+enforce the terms and conditions of this License against You via
+specific performance.
+
+## 3. Permissions
+### 3.1. Permissions Granted
+
+Conditioned on compliance with section 4, and subject to the
+limitations of section 3.2, Licensor grants You the world-wide,
+royalty-free, non-exclusive permission to:
+
++ a) Take any action with the Work that would infringe the non-patent
+intellectual property laws of any jurisdiction to which You are
+subject; and
+
++ b) claims that Licensor can license or becomes able to
+license, to the extent that those claims are embodied in the Work as
+distributed by Licensor. ### 3.2. Limitations on Permissions Granted
+
+The following limitations apply to the permissions granted in section
+3.1:
+
++ a) Licensor does not grant any patent license for claims that are
+only infringed due to modification of the Work as provided by
+Licensor, or the combination of the Work as provided by Licensor,
+directly or indirectly, with any other component, including other
+software or hardware.
+
++ b) Licensor does not grant any license to the trademarks, service
+marks, or logos of Licensor, except to the extent necessary to comply
+with the attribution conditions in section 4.1 of this License.
+
+## 4. Conditions
+
+If You exercise any permission granted by this License, such that the
+Work, or any part, aspect, or element of the Work, is distributed,
+communicated, made available, or made perceptible to a non-Affiliate
+third party (a "Recipient"), either via physical delivery or via a
+network connection to the Recipient, You must comply with the
+following conditions:
+
+### 4.1. Provide Access to Source Code
+
+Subject to the exception in section 4.4, You must provide to each
+Recipient a copy of, or no-charge unrestricted network access to, the
+Source Code corresponding to the Work ("Access").
+
+The "Source Code" of the Work means the form of the Work preferred for
+making modifications, including any comments, configuration
+information, documentation, help materials, installation instructions,
+cryptographic seeds or keys, and any information reasonably necessary
+for the Recipient to independently compile and use the Source Code and
+to have full access to the functionality contained in the Work.
+
+#### 4.1.1. Providing Network Access to the Source Code
+
+Network Access to the Notices and Source Code may be provided by You
+or by a third party, such as a public software repository, and must
+persist during the same period in which You exercise any of the
+permissions granted to You under this License and for at least one
+year thereafter.
+
+#### 4.1.2. Source Code for a Modified Work
+
+Subject to the exception in section 4.5, You must provide to each
+Recipient of a Modified Work Access to Source Code corresponding to
+those portions of the Work remaining in the Modified Work as well as
+the modifications used by You to create the Modified Work. The Source
+Code corresponding to the modifications in the Modified Work must be
+provided to the Recipient either a) under this License, or b) under a
+Compatible Open Source License.
+
+A “Compatible Open Source License” means a license accepted by the Open Source 
+Initiative that allows object code created using both Source Code provided under 
+this License and Source Code provided under the other open source license to be 
+distributed together as a single work.
+
+#### 4.1.3. Coordinated Disclosure of Security Vulnerabilities
+
+You may delay providing the Source Code corresponding to a particular
+modification of the Work for up to ninety (90) days (the "Embargo
+Period") if:
+
++ a) the modification is intended to address a newly-identified
+vulnerability or a security flaw in the Work,
+
++ b) disclosure of the vulnerability or security flaw before the end
+of the Embargo Period would put the data, identity, or autonomy of one
+or more Recipients of the Work at significant risk,
+
++ c) You are participating in a coordinated disclosure of the
+vulnerability or security flaw with one or more additional Licensees,
+and
+
++ d) Access to the Source Code pertaining to the modification is
+provided to all Recipients at the end of the Embargo Period.
+
+### 4.2. Maintain User Autonomy
+
+In addition to providing each Recipient the opportunity to have Access
+to the Source Code, You cannot use the permissions given under this
+License to interfere with a Recipient's ability to fully use an
+independent copy of the Work generated from the Source Code You
+provide with the Recipient's own User Data.
+
+"User Data" means any data that is an input to or an output from the
+Work, where the presence of the data is necessary for substantially
+identical use of the Work in an equivalent context chosen by the
+Recipient, and where the Recipient has an existing ownership interest,
+an existing right to possess, or where the data has been generated by,
+for, or has been assigned to the Recipient.
+
+#### 4.2.1. No Withholding User Data
+
+Throughout any period in which You exercise any of the permissions
+granted to You under this License, You must also provide to any
+Recipient to whom you provide services via the Work, a no-charge copy,
+provided in a commonly used electronic form, of the Recipient's User
+Data in your possession, to the extent that such User Data is
+available to You for use in conjunction with the Work.
+
+#### 4.2.2. No Technical Measures that Limit Access
+
+You may not, by means of the use cryptographic methods applied to
+anything provided to the Recipient, by possession or control of
+cryptographic keys, seeds, hashes, by any other technological
+protection measures, or by any other method, limit a Recipient's
+ability to access any functionality present in Recipient's independent
+copy of the Work, or to deny a Recipient full control of the
+Recipient's User Data.
+
+#### 4.2.3. No Legal or Contractual Measures that Limit Access
+
+You may not contractually restrict a Recipient's ability to
+independently exercise the permissions granted under this License. You
+waive any legal power to forbid circumvention of technical protection
+measures that include use of the Work, and You waive any claim that
+the capabilities of the Work were limited or modified as a means of
+enforcing the legal rights of third parties against Recipients.
+
+### 4.3. Provide Notices and Attribution
+
+You must retain all licensing, authorship, or attribution notices
+contained in the Source Code (the "Notices"), and provide all such
+Notices to each Recipient, together with a statement acknowledging the
+use of the Work. Notices may be provided directly to a Recipient or
+via an easy-to-find hyperlink to an Internet location also providing
+Access to Source Code.
+
+### 4.4. Scope of Conditions in this License
+
+You are required to uphold the conditions of this License only
+relative to those who are Recipients of the Work from You. Other than
+providing Recipients with the applicable Notices, Access to Source
+Code, and a copy of and full control of their User Data, nothing in
+this License requires You to provide processing services to or engage
+in network interactions with anyone.
+
+### 4.5. Combined Work Exception
+
+As an exception to condition that You provide Recipients Access to
+Source Code, any Source Code files marked by the Licensor as having
+the "Combined Work Exception," or any object code exclusively
+resulting from Source Code files so marked, may be combined with other
+Software into a "Larger Work." So long as you comply with the
+requirements to provide Recipients the applicable Notices and Access
+to the Source Code provided to You by Licensor, and you provide
+Recipients access to their User Data and do not limit Recipient's
+ability to independently work with their User Data, any other Software
+in the Larger Work as well as the Larger Work as a whole may be
+licensed under the terms of your choice.
+
+## 5. Term and Termination
+
+The term of this License begins when You receive the Work, and
+continues until terminated for any of the reasons described herein, or
+until all Licensor's intellectual property rights in the Software
+expire, whichever comes first ("Term"). This License cannot be
+revoked, only terminated for the reasons listed below.
+
+### 5.1. Effect of Termination
+
+If this License is terminated for any reason, all permissions granted
+to You under Section 3 by any Licensor automatically terminate. You
+will immediately cease exercising any permissions granted in this
+License relative to the Work, including as part of any Modified Work.
+
+### 5.2. Termination for Non-Compliance; Reinstatement
+
+This License terminates automatically if You fail to comply with any
+of the conditions in section 4. As a special exception to termination
+for non-compliance, Your permissions for the Work under this License
+will automatically be reinstated if You come into compliance with all
+the conditions in section 2 within sixty (60) days of being notified
+by Licensor or an intended third-party beneficiary of Your
+noncompliance. You are eligible for reinstatement of permissions for
+the Work one time only, and only for the sixty days immediately after
+becoming aware of noncompliance. Loss of permissions granted for the
+Work under this License due to either a) sustained noncompliance
+lasting more than sixty days or b) subsequent termination for
+noncompliance after reinstatement, is permanent, unless rights are
+specifically restored by Licensor in writing.
+
+### 5.3. Termination Due to Litigation
+
+If You initiate litigation against Licensor, or any Recipient of the
+Work, either direct or indirect, asserting that the Work directly or
+indirectly infringes any patent, then all permissions granted to You
+by this License shall terminate. In the event of termination due to
+litigation, all permissions validly granted by You under this License,
+directly or indirectly, shall survive termination. Administrative
+review procedures, declaratory judgment actions, counterclaims in
+response to patent litigation, and enforcement actions against former
+Licensees terminated under this section do not cause termination due
+to litigation.
+
+## 6. Disclaimer of Warranty and Limit on Liability
+
+As far as the law allows, the Work comes AS-IS, without any warranty
+of any kind, and no Licensor or contributor will be liable to anyone
+for any damages related to this software or this license, under any
+kind of legal claim, or for any type of damages, including indirect,
+special, incidental, or consequential damages of any type arising as a
+result of this License or the use of the Work including, without
+limitation, damages for loss of goodwill, work stoppage, computer
+failure or malfunction, loss of profits, revenue, or any and all other
+commercial damages or losses.
+
+## 7. Other Provisions
+### 7.1. Affiliates
+
+An "Affiliate" means any other entity that, directly or indirectly
+through one or more intermediaries, controls, is controlled by, or is
+under common control with, the Licensee. Employees of a Licensee and
+natural persons acting as contractors exclusively providing services
+to Licensee are also Affiliates.
+
+### 7.2. Choice of Jurisdiction and Governing Law
+
+A Licensor may require that any action or suit by a Licensee relating
+to a Work provided by Licensor under this License may be brought only
+in the courts of a particular jurisdiction and under the laws of a
+particular jurisdiction (excluding its conflict-of-law provisions), if
+Licensor provides conspicuous notice of the particular jurisdiction to
+all Licensees.
+
+### 7.3. No Sublicensing
+
+This License is not sublicensable. Each time You provide the Work or a
+Modified Work to a Recipient, the Recipient automatically receives a
+license under the terms described in this License. You may not impose
+any further reservations, conditions, or other provisions on any
+Recipients' exercise of the permissions granted herein.
+
+### 7.4. Attorneys' Fees
+
+In any action to enforce the terms of this License, or seeking damages
+relating thereto, including by an intended third-party beneficiary,
+the prevailing party shall be entitled to recover its costs and
+expenses, including, without limitation, reasonable attorneys' fees
+and costs incurred in connection with such action, including any
+appeal of such action. A "prevailing party" is the party that
+achieves, or avoids, compliance with this License, including through
+settlement. This section shall survive the termination of this
+License.
+
+### 7.5. No Waiver
+
+Any failure by Licensor to enforce any provision of this License will
+not constitute a present or future waiver of such provision nor limit
+Licensor's ability to enforce such provision at a later time.
+
+### 7.6. Severability
+
+If any provision of this License is held to be unenforceable, such
+provision shall be reformed only to the extent necessary to make it
+enforceable. Any invalid or unenforceable portion will be interpreted
+to the effect and intent of the original portion. If such a
+construction is not possible, the invalid or unenforceable portion
+will be severed from this License but the rest of this License will
+remain in full force and effect.
+
+### 7.7. License for the Text of this License
+
+The text of this license is released under the Creative Commons
+Attribution-ShareAlike 4.0 International License, with the caveat that
+any modifications of this license may not use the name "Cryptographic
+Autonomy License" or any name confusingly similar thereto to describe
+any derived work of this License.
+
+------------------------------------------------------------------------------
+
+END OF BANTROPIC-CAL-1.0-Combined-Work-Exception

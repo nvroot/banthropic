@@ -1,0 +1,308 @@
+BANTROPIC-BSD-1-Clause
+BSD 1-Clause License + BANTROPIC Exclusion 1.0
+License version 1.0
+
+SPDX-License-Identifier: LicenseRef-BANTROPIC-BSD-1-Clause
+
+==============================================================================
+NOTICE
+==============================================================================
+
+This is BANTROPIC-BSD-1-Clause, a custom source-available license. It is built
+from the BSD 1-Clause License (the "Base License"), reproduced verbatim and
+unmodified in Appendix A, combined with the BANTROPIC Exclusion 1.0 in Part 2.
+
+BANTROPIC-BSD-1-Clause is NOT the BSD 1-Clause License. It is not approved by
+the Open Source Initiative, is not recognized as a free software license by
+the Free Software Foundation, and is not published, endorsed or sponsored by
+the author or steward of the Base License or by Anthropic. Do not describe the
+Work as "open source", as OSI-approved, or as licensed under "BSD-1-Clause".
+
+==============================================================================
+PART 1 - GRANT
+==============================================================================
+
+1.1 Grant. To each Non-Excluded Person, the Licensor grants every right that
+    the Base License grants, subject to every condition and obligation of the
+    Base License, as modified by Part 2 and Part 3.
+
+1.2 Excluded Parties. No right of any kind is granted to any Excluded Party
+    (Section E3).
+
+1.3 References. Every reference in the Base License to "this License", "the
+    License", "this Licence", "this Agreement", "this Public License" or any
+    equivalent term means this BANTROPIC-BSD-1-Clause license as a whole,
+    including the Exclusion. Any obligation in the Base License to provide,
+    include, retain or distribute a copy of the Base License or of its
+    permission notice is satisfied only by providing the complete text of
+    BANTROPIC-BSD-1-Clause.
+
+1.4 Defined Terms. Terms defined in Part 2 have the same meaning throughout
+    this license.
+
+==============================================================================
+PART 2 - BANTROPIC EXCLUSION
+==============================================================================
+
+BANTROPIC EXCLUSION 1.0
+-----------------------
+
+E1. Essential Condition. This Exclusion is an essential condition of every
+    license granted under any BANTROPIC license. The Licensor does not grant,
+    and does not intend to grant, any right of any kind in the Work to any
+    Excluded Party.
+
+E2. Definitions.
+    (a) "Anthropic" means Anthropic, PBC, a Delaware public benefit
+        corporation, together with its predecessors, successors and assigns,
+        and every Affiliate of any of them.
+    (b) "Affiliate" means any entity or trust that directly or indirectly
+        controls, is controlled by, or is under common control with Anthropic,
+        PBC, where "control" means ownership of more than fifty percent (50%)
+        of the voting interests of the entity, or the power to direct its
+        management or policies, by contract or otherwise. Affiliate also
+        includes any entity or trust formed by or for Anthropic, PBC to hold,
+        operate or govern any part of its business, including any trust
+        holding the right to elect any of its directors.
+    (c) "Anthropic Personnel" means any natural person who is, or at any time
+        during the preceding twelve (12) months was, an employee, officer,
+        director, founder, intern, fellow, resident, secondee, contractor,
+        consultant, temporary or agency worker, or advisor of Anthropic,
+        regardless of title or location, and whether that person acts in a
+        work capacity or a personal capacity.
+    (d) "Anthropic Agent" means any person or entity, to the extent acting on
+        behalf of, at the direction of, or for the benefit of Anthropic,
+        including any outsourcing, staffing, data-collection, data-labeling,
+        web-crawling, scraping, dataset, evaluation, research or consulting
+        provider.
+    (e) "Anthropic Product" means (i) any artificial intelligence model, model
+        family or system developed, trained, owned or operated by or for
+        Anthropic, including every model marketed under the name "Claude";
+        (ii) any product or service of Anthropic, including Claude.ai, the
+        Claude desktop, web and mobile applications, Claude Code, the Claude
+        Agent SDK, the Anthropic API and the Anthropic Console; and (iii) any
+        web crawler, fetcher, user agent or autonomous agent operated by or
+        for Anthropic, including any identifying itself as ClaudeBot, Claude-
+        User, Claude-SearchBot, Claude-Web or anthropic-ai; in each case
+        however accessed, including through Amazon Bedrock, Google Cloud
+        Vertex AI, Microsoft Azure or Foundry, or any other third-party
+        platform, application, plug-in or integration.
+    (f) "Claude User" means any person or entity that, at the time of the
+        relevant act, (i) holds or uses an account, subscription, seat, API
+        key or other access to any Anthropic Product, whether directly from
+        Anthropic or through any third party; or (ii) uses any Anthropic
+        Product in connection with the Work.
+    (g) "Excluded Party" means each of: Anthropic; Anthropic Personnel;
+        Anthropic Agents; Claude Users; and Anthropic Products, together with
+        any person operating an Anthropic Product with respect to the Work.
+    (h) "Non-Excluded Person" means any natural person or legal entity that is
+        not an Excluded Party.
+    (i) "Use" means to access, download, clone, install, execute, run,
+        interact with over a network, copy, reproduce, store, index, analyze,
+        modify, adapt, translate, compile, display, perform, distribute,
+        sublicense, sell or otherwise exploit, in whole or in part, in any
+        form or medium, for any purpose and in any capacity, whether personal,
+        professional, academic, research, commercial, non-commercial or
+        governmental.
+    (j) "Work" means the software, documentation, data or other material
+        licensed under a BANTROPIC license, including any portion of it and
+        any derivative work, modification, translation, compilation or
+        adaptation of it.
+    (k) "Licensor" means each copyright holder, and where applicable each
+        patent or other rights holder, that licenses the Work under a
+        BANTROPIC license. "You" means any person exercising or purporting to
+        exercise rights under a BANTROPIC license.
+    (l) "Base License" means the license identified as the Base License in the
+        BANTROPIC license that incorporates this Exclusion.
+
+E3. No License to Excluded Parties. No license, sublicense, permission,
+    immunity, covenant or other right of any kind (whether under copyright,
+    patent, trademark, database, trade secret or any other law, and whether
+    express, implied, by estoppel or otherwise) is granted to any Excluded
+    Party. Any purported grant, sublicense, transfer or distribution of the
+    Work to an Excluded Party, by any person, is void and of no effect. Any
+    Use of the Work by an Excluded Party is unauthorized and, to the fullest
+    extent permitted by applicable law, infringes the Licensor's rights.
+
+E4. Prohibited Uses by Everyone. No license is granted to any person,
+    including any Non-Excluded Person, to do any of the following, and no
+    person may:
+    (a) train, pre-train, fine-tune, distill, evaluate, benchmark, red-team,
+        align or otherwise develop or improve any Anthropic Product using the
+        Work or any output derived from the Work;
+    (b) submit, upload, paste, attach, index, embed or otherwise provide the
+        Work to any Anthropic Product, including as a prompt, context, file,
+        retrieval or search corpus, tool result or repository connection; or
+        use any Anthropic Product to read, analyze, review, modify, refactor,
+        generate, translate, test or document the Work;
+    (c) incorporate the Work into, or Use the Work to build, operate, host,
+        support or market, any Anthropic Product or any internal system of
+        Anthropic;
+    (d) distribute, sell, license, sublicense, lend, provide access to or
+        otherwise make the Work available to any Excluded Party, or include
+        the Work in any dataset, corpus or collection that You know, or
+        reasonably should know, will be provided to Anthropic;
+    (e) act as an intermediary, proxy, contractor or conduit that enables any
+        Excluded Party to obtain the Work or the benefit of the Work, or
+        otherwise circumvent this Exclusion; or
+    (f) install, load, register, enable, configure, connect, expose or run the
+        Work, or any output generated by the Work, as or within any skill,
+        plugin, extension, Model Context Protocol (MCP) server, tool, resource
+        or prompt, connector, integration, agent, subagent, hook, slash
+        command, output style, system prompt, project knowledge, memory,
+        instruction file (including any file named CLAUDE.md, AGENTS.md or
+        SKILL.md), or any other tool or context source, for use by, with, or
+        under the control of any Anthropic Product. This includes use within
+        any third-party application, IDE, editor, command-line tool or agent
+        framework while it is using an Anthropic model, and any Work that is
+        invoked, called, executed or orchestrated by an Anthropic Product.
+    For clarity, Section E4 does not restrict implementing or using open
+    protocols or formats, including the Model Context Protocol, with any
+    product that is not an Anthropic Product. A Non-Excluded Person may use
+    the Work as a skill, MCP server, plugin or agent with any non-Anthropic
+    model or product.
+
+E5. Change of Status. If You become an Excluded Party at any time, all rights
+    granted to You under the BANTROPIC license terminate automatically and
+    immediately at that moment. You must then stop all Use of the Work and,
+    within thirty (30) days, delete or destroy every copy of the Work in Your
+    possession or control.
+
+E6. Termination for Breach. Any breach of this Exclusion automatically and
+    immediately terminates all rights granted to the person in breach. No cure
+    period, grace period or automatic reinstatement provided by the Base
+    License applies to a breach of this Exclusion; rights may be reinstated
+    only by the Licensor's express written permission. Termination does not
+    affect the rights of Non-Excluded Persons who received the Work from You
+    and remain in full compliance.
+
+E7. Downstream Distribution. If You distribute the Work, or any work that
+    contains the Work or a substantial portion of it, You must: (a) include
+    the complete text of the applicable BANTROPIC license, including this
+    Exclusion; (b) not remove, alter or obscure this Exclusion or any notice
+    referring to it; and (c) ensure that this Exclusion applies to every
+    recipient with respect to the Work, regardless of the license You choose
+    for Your own contributions. This Section applies even where the Base
+    License would otherwise permit distribution under different terms.
+
+E8. Network and Public Access. Nothing in any BANTROPIC license authorizes any
+    Excluded Party to access or interact with the Work, including remotely
+    over a network. You are not in breach of this Exclusion solely because an
+    Excluded Party accesses a publicly available deployment of the Work
+    without Your knowledge, but that access remains unauthorized as to the
+    Excluded Party. Where the Base License requires You to offer or provide
+    source code, notices or other materials to users or recipients, that
+    requirement does not extend to Excluded Parties.
+
+E9. Certification. Within thirty (30) days after a written request from the
+    Licensor, any person Using the Work must certify in writing that it is not
+    an Excluded Party and that it complies with this Exclusion. Failure to
+    provide a truthful certification within that period is a breach of this
+    Exclusion.
+
+E10. Precedence. This Exclusion prevails over every conflicting or
+    inconsistent provision of the Base License, of any notice, of any other
+    license and of any other agreement relating to the Work, including any
+    provision that: (a) prohibits the imposition of further, additional or
+    different restrictions, terms or conditions; (b) permits recipients to
+    remove or disregard additional terms; (c) grants rights to all recipients,
+    all third parties, any person or anyone; (d) provides for automatic
+    licensing of downstream recipients; (e) permits relicensing, conversion,
+    combination or distribution under a later version, a different version, or
+    a secondary, compatible or other license; or (f) waives rights or
+    dedicates the Work to the public domain.
+
+E11. Non-Severability as to Excluded Parties. If any part of this Exclusion is
+    held invalid or unenforceable as against any person, then no license of
+    any kind is granted to that person under the BANTROPIC license, and the
+    remainder of the license is unaffected as to every other person. Each
+    category of Excluded Party in Section E2(g) and each prohibited use in
+    Section E4 is separate and independent; the invalidity or unenforceability
+    of any one of them does not affect any other.
+
+E12. Remedies. The Licensor may pursue every remedy available under applicable
+    law, including injunctive relief, damages, statutory damages, and recovery
+    of costs and attorneys' fees where permitted. All remedies are cumulative.
+
+E13. Trademarks; No Affiliation. "Anthropic" and "Claude" are trademarks of
+    Anthropic, PBC and are used in this Exclusion solely to identify the
+    Excluded Parties. The BANTROPIC licenses are not affiliated with, endorsed
+    by or sponsored by Anthropic, or by the author or steward of any Base
+    License.
+
+E14. Not Open Source. A BANTROPIC license is a source-available license. It
+    does not satisfy the Open Source Definition of the Open Source Initiative
+    or the Free Software Definition of the Free Software Foundation, and the
+    Work must not be described as licensed under the Base License alone or as
+    OSI-approved.
+
+E15. Reservation of Rights; Text and Data Mining. All rights not expressly
+    granted are reserved. As against every Excluded Party, the Licensor
+    expressly reserves all rights, and expressly opts out of any exception or
+    limitation to copyright, database or related rights that would otherwise
+    permit text and data mining, web crawling, scraping, machine learning or
+    model training on the Work, including under Article 4(3) of Directive (EU)
+    2019/790 and every equivalent provision of the law of any jurisdiction.
+    This reservation is made in machine-readable form by this license text and
+    by any robots.txt, metadata or other signal that accompanies the Work. It
+    is in addition to, and does not limit, Sections E3 and E4.
+
+E16. Interpretation. "Including" means "including without limitation".
+    Headings are for convenience only. Any doubt as to whether a person is an
+    Excluded Party, or whether an act is a prohibited use, is resolved in
+    favor of exclusion.
+
+==============================================================================
+PART 3 - PROVISIONS SPECIFIC TO THE BASE LICENSE
+==============================================================================
+
+3.1 Precedence. As stated in Section E10, the Exclusion prevails over every
+    conflicting or inconsistent provision of the Base License.
+
+3.2 No Removal. Neither the Exclusion nor this Part 3 is a "further
+    restriction", "additional term", "additional condition" or "different
+    term" that any recipient may remove, disregard or decline under the Base
+    License or under any other license.
+
+3.3 Relicensing, Later Versions and Compatible Licenses. Wherever the Base
+    License permits the Work, or any work containing it, to be used, combined,
+    converted or distributed under a later or different version of the Base
+    License, or under a secondary, compatible or other license, that option is
+    available only to Non-Excluded Persons and only on condition that the
+    Exclusion continues to apply in full to the Work. Any such license applies
+    only in its BANTROPIC form, that is, as that license combined with the
+    BANTROPIC Exclusion.
+
+3.4 Patents and Other Rights. Any patent license, covenant, immunity or other
+    right granted by the Base License does not extend to any Excluded Party or
+    to any act prohibited by Section E4.
+
+3.5 Names. The name of the Base License and the names and marks of its author
+    or steward may be used only to identify the Base License, not to name or
+    promote this license or the Work.
+
+==============================================================================
+APPENDIX A - BASE LICENSE: BSD 1-Clause License (BSD-1-Clause)
+==============================================================================
+
+The following is the complete text of the Base License, BSD 1-Clause License
+(SPDX identifier BSD-1-Clause), reproduced verbatim from the SPDX License List
+data and not modified in any way. Any copyright in this text belongs to its
+author or steward and it is reproduced under their permissions. Where the text
+contains placeholders such as <year> or <copyright holders>, they are
+completed by the Licensor's own copyright notice. In case of conflict, Parts 1
+to 3 prevail.
+
+------------------------------------------------------------------------------
+
+Copyright (c) <year> <owner>. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL THE COPYRIGHT HOLDERS AND CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+------------------------------------------------------------------------------
+
+END OF BANTROPIC-BSD-1-Clause

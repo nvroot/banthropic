@@ -1,0 +1,411 @@
+BANTROPIC-APSL-1.1
+Apple Public Source License 1.1 + BANTROPIC Exclusion 1.0
+License version 1.0
+
+SPDX-License-Identifier: LicenseRef-BANTROPIC-APSL-1.1
+
+==============================================================================
+NOTICE
+==============================================================================
+
+This is BANTROPIC-APSL-1.1, a custom source-available license. It is built
+from the Apple Public Source License 1.1 (the "Base License"), reproduced
+verbatim and unmodified in Appendix A, combined with the BANTROPIC Exclusion
+1.0 in Part 2.
+
+BANTROPIC-APSL-1.1 is NOT the Apple Public Source License 1.1. It is not
+approved by the Open Source Initiative, is not recognized as a free software
+license by the Free Software Foundation, and is not published, endorsed or
+sponsored by the author or steward of the Base License or by Anthropic. Do not
+describe the Work as "open source", as OSI-approved, or as licensed under
+"APSL-1.1".
+
+==============================================================================
+PART 1 - GRANT
+==============================================================================
+
+1.1 Grant. To each Non-Excluded Person, the Licensor grants every right that
+    the Base License grants, subject to every condition and obligation of the
+    Base License, as modified by Part 2 and Part 3.
+
+1.2 Excluded Parties. No right of any kind is granted to any Excluded Party
+    (Section E3).
+
+1.3 References. Every reference in the Base License to "this License", "the
+    License", "this Licence", "this Agreement", "this Public License" or any
+    equivalent term means this BANTROPIC-APSL-1.1 license as a whole,
+    including the Exclusion. Any obligation in the Base License to provide,
+    include, retain or distribute a copy of the Base License or of its
+    permission notice is satisfied only by providing the complete text of
+    BANTROPIC-APSL-1.1.
+
+1.4 Defined Terms. Terms defined in Part 2 have the same meaning throughout
+    this license.
+
+==============================================================================
+PART 2 - BANTROPIC EXCLUSION
+==============================================================================
+
+BANTROPIC EXCLUSION 1.0
+-----------------------
+
+E1. Essential Condition. This Exclusion is an essential condition of every
+    license granted under any BANTROPIC license. The Licensor does not grant,
+    and does not intend to grant, any right of any kind in the Work to any
+    Excluded Party.
+
+E2. Definitions.
+    (a) "Anthropic" means Anthropic, PBC, a Delaware public benefit
+        corporation, together with its predecessors, successors and assigns,
+        and every Affiliate of any of them.
+    (b) "Affiliate" means any entity or trust that directly or indirectly
+        controls, is controlled by, or is under common control with Anthropic,
+        PBC, where "control" means ownership of more than fifty percent (50%)
+        of the voting interests of the entity, or the power to direct its
+        management or policies, by contract or otherwise. Affiliate also
+        includes any entity or trust formed by or for Anthropic, PBC to hold,
+        operate or govern any part of its business, including any trust
+        holding the right to elect any of its directors.
+    (c) "Anthropic Personnel" means any natural person who is, or at any time
+        during the preceding twelve (12) months was, an employee, officer,
+        director, founder, intern, fellow, resident, secondee, contractor,
+        consultant, temporary or agency worker, or advisor of Anthropic,
+        regardless of title or location, and whether that person acts in a
+        work capacity or a personal capacity.
+    (d) "Anthropic Agent" means any person or entity, to the extent acting on
+        behalf of, at the direction of, or for the benefit of Anthropic,
+        including any outsourcing, staffing, data-collection, data-labeling,
+        web-crawling, scraping, dataset, evaluation, research or consulting
+        provider.
+    (e) "Anthropic Product" means (i) any artificial intelligence model, model
+        family or system developed, trained, owned or operated by or for
+        Anthropic, including every model marketed under the name "Claude";
+        (ii) any product or service of Anthropic, including Claude.ai, the
+        Claude desktop, web and mobile applications, Claude Code, the Claude
+        Agent SDK, the Anthropic API and the Anthropic Console; and (iii) any
+        web crawler, fetcher, user agent or autonomous agent operated by or
+        for Anthropic, including any identifying itself as ClaudeBot, Claude-
+        User, Claude-SearchBot, Claude-Web or anthropic-ai; in each case
+        however accessed, including through Amazon Bedrock, Google Cloud
+        Vertex AI, Microsoft Azure or Foundry, or any other third-party
+        platform, application, plug-in or integration.
+    (f) "Claude User" means any person or entity that, at the time of the
+        relevant act, (i) holds or uses an account, subscription, seat, API
+        key or other access to any Anthropic Product, whether directly from
+        Anthropic or through any third party; or (ii) uses any Anthropic
+        Product in connection with the Work.
+    (g) "Excluded Party" means each of: Anthropic; Anthropic Personnel;
+        Anthropic Agents; Claude Users; and Anthropic Products, together with
+        any person operating an Anthropic Product with respect to the Work.
+    (h) "Non-Excluded Person" means any natural person or legal entity that is
+        not an Excluded Party.
+    (i) "Use" means to access, download, clone, install, execute, run,
+        interact with over a network, copy, reproduce, store, index, analyze,
+        modify, adapt, translate, compile, display, perform, distribute,
+        sublicense, sell or otherwise exploit, in whole or in part, in any
+        form or medium, for any purpose and in any capacity, whether personal,
+        professional, academic, research, commercial, non-commercial or
+        governmental.
+    (j) "Work" means the software, documentation, data or other material
+        licensed under a BANTROPIC license, including any portion of it and
+        any derivative work, modification, translation, compilation or
+        adaptation of it.
+    (k) "Licensor" means each copyright holder, and where applicable each
+        patent or other rights holder, that licenses the Work under a
+        BANTROPIC license. "You" means any person exercising or purporting to
+        exercise rights under a BANTROPIC license.
+    (l) "Base License" means the license identified as the Base License in the
+        BANTROPIC license that incorporates this Exclusion.
+
+E3. No License to Excluded Parties. No license, sublicense, permission,
+    immunity, covenant or other right of any kind (whether under copyright,
+    patent, trademark, database, trade secret or any other law, and whether
+    express, implied, by estoppel or otherwise) is granted to any Excluded
+    Party. Any purported grant, sublicense, transfer or distribution of the
+    Work to an Excluded Party, by any person, is void and of no effect. Any
+    Use of the Work by an Excluded Party is unauthorized and, to the fullest
+    extent permitted by applicable law, infringes the Licensor's rights.
+
+E4. Prohibited Uses by Everyone. No license is granted to any person,
+    including any Non-Excluded Person, to do any of the following, and no
+    person may:
+    (a) train, pre-train, fine-tune, distill, evaluate, benchmark, red-team,
+        align or otherwise develop or improve any Anthropic Product using the
+        Work or any output derived from the Work;
+    (b) submit, upload, paste, attach, index, embed or otherwise provide the
+        Work to any Anthropic Product, including as a prompt, context, file,
+        retrieval or search corpus, tool result or repository connection; or
+        use any Anthropic Product to read, analyze, review, modify, refactor,
+        generate, translate, test or document the Work;
+    (c) incorporate the Work into, or Use the Work to build, operate, host,
+        support or market, any Anthropic Product or any internal system of
+        Anthropic;
+    (d) distribute, sell, license, sublicense, lend, provide access to or
+        otherwise make the Work available to any Excluded Party, or include
+        the Work in any dataset, corpus or collection that You know, or
+        reasonably should know, will be provided to Anthropic;
+    (e) act as an intermediary, proxy, contractor or conduit that enables any
+        Excluded Party to obtain the Work or the benefit of the Work, or
+        otherwise circumvent this Exclusion; or
+    (f) install, load, register, enable, configure, connect, expose or run the
+        Work, or any output generated by the Work, as or within any skill,
+        plugin, extension, Model Context Protocol (MCP) server, tool, resource
+        or prompt, connector, integration, agent, subagent, hook, slash
+        command, output style, system prompt, project knowledge, memory,
+        instruction file (including any file named CLAUDE.md, AGENTS.md or
+        SKILL.md), or any other tool or context source, for use by, with, or
+        under the control of any Anthropic Product. This includes use within
+        any third-party application, IDE, editor, command-line tool or agent
+        framework while it is using an Anthropic model, and any Work that is
+        invoked, called, executed or orchestrated by an Anthropic Product.
+    For clarity, Section E4 does not restrict implementing or using open
+    protocols or formats, including the Model Context Protocol, with any
+    product that is not an Anthropic Product. A Non-Excluded Person may use
+    the Work as a skill, MCP server, plugin or agent with any non-Anthropic
+    model or product.
+
+E5. Change of Status. If You become an Excluded Party at any time, all rights
+    granted to You under the BANTROPIC license terminate automatically and
+    immediately at that moment. You must then stop all Use of the Work and,
+    within thirty (30) days, delete or destroy every copy of the Work in Your
+    possession or control.
+
+E6. Termination for Breach. Any breach of this Exclusion automatically and
+    immediately terminates all rights granted to the person in breach. No cure
+    period, grace period or automatic reinstatement provided by the Base
+    License applies to a breach of this Exclusion; rights may be reinstated
+    only by the Licensor's express written permission. Termination does not
+    affect the rights of Non-Excluded Persons who received the Work from You
+    and remain in full compliance.
+
+E7. Downstream Distribution. If You distribute the Work, or any work that
+    contains the Work or a substantial portion of it, You must: (a) include
+    the complete text of the applicable BANTROPIC license, including this
+    Exclusion; (b) not remove, alter or obscure this Exclusion or any notice
+    referring to it; and (c) ensure that this Exclusion applies to every
+    recipient with respect to the Work, regardless of the license You choose
+    for Your own contributions. This Section applies even where the Base
+    License would otherwise permit distribution under different terms.
+
+E8. Network and Public Access. Nothing in any BANTROPIC license authorizes any
+    Excluded Party to access or interact with the Work, including remotely
+    over a network. You are not in breach of this Exclusion solely because an
+    Excluded Party accesses a publicly available deployment of the Work
+    without Your knowledge, but that access remains unauthorized as to the
+    Excluded Party. Where the Base License requires You to offer or provide
+    source code, notices or other materials to users or recipients, that
+    requirement does not extend to Excluded Parties.
+
+E9. Certification. Within thirty (30) days after a written request from the
+    Licensor, any person Using the Work must certify in writing that it is not
+    an Excluded Party and that it complies with this Exclusion. Failure to
+    provide a truthful certification within that period is a breach of this
+    Exclusion.
+
+E10. Precedence. This Exclusion prevails over every conflicting or
+    inconsistent provision of the Base License, of any notice, of any other
+    license and of any other agreement relating to the Work, including any
+    provision that: (a) prohibits the imposition of further, additional or
+    different restrictions, terms or conditions; (b) permits recipients to
+    remove or disregard additional terms; (c) grants rights to all recipients,
+    all third parties, any person or anyone; (d) provides for automatic
+    licensing of downstream recipients; (e) permits relicensing, conversion,
+    combination or distribution under a later version, a different version, or
+    a secondary, compatible or other license; or (f) waives rights or
+    dedicates the Work to the public domain.
+
+E11. Non-Severability as to Excluded Parties. If any part of this Exclusion is
+    held invalid or unenforceable as against any person, then no license of
+    any kind is granted to that person under the BANTROPIC license, and the
+    remainder of the license is unaffected as to every other person. Each
+    category of Excluded Party in Section E2(g) and each prohibited use in
+    Section E4 is separate and independent; the invalidity or unenforceability
+    of any one of them does not affect any other.
+
+E12. Remedies. The Licensor may pursue every remedy available under applicable
+    law, including injunctive relief, damages, statutory damages, and recovery
+    of costs and attorneys' fees where permitted. All remedies are cumulative.
+
+E13. Trademarks; No Affiliation. "Anthropic" and "Claude" are trademarks of
+    Anthropic, PBC and are used in this Exclusion solely to identify the
+    Excluded Parties. The BANTROPIC licenses are not affiliated with, endorsed
+    by or sponsored by Anthropic, or by the author or steward of any Base
+    License.
+
+E14. Not Open Source. A BANTROPIC license is a source-available license. It
+    does not satisfy the Open Source Definition of the Open Source Initiative
+    or the Free Software Definition of the Free Software Foundation, and the
+    Work must not be described as licensed under the Base License alone or as
+    OSI-approved.
+
+E15. Reservation of Rights; Text and Data Mining. All rights not expressly
+    granted are reserved. As against every Excluded Party, the Licensor
+    expressly reserves all rights, and expressly opts out of any exception or
+    limitation to copyright, database or related rights that would otherwise
+    permit text and data mining, web crawling, scraping, machine learning or
+    model training on the Work, including under Article 4(3) of Directive (EU)
+    2019/790 and every equivalent provision of the law of any jurisdiction.
+    This reservation is made in machine-readable form by this license text and
+    by any robots.txt, metadata or other signal that accompanies the Work. It
+    is in addition to, and does not limit, Sections E3 and E4.
+
+E16. Interpretation. "Including" means "including without limitation".
+    Headings are for convenience only. Any doubt as to whether a person is an
+    Excluded Party, or whether an act is a prohibited use, is resolved in
+    favor of exclusion.
+
+==============================================================================
+PART 3 - PROVISIONS SPECIFIC TO THE BASE LICENSE
+==============================================================================
+
+3.1 Precedence. As stated in Section E10, the Exclusion prevails over every
+    conflicting or inconsistent provision of the Base License.
+
+3.2 No Removal. Neither the Exclusion nor this Part 3 is a "further
+    restriction", "additional term", "additional condition" or "different
+    term" that any recipient may remove, disregard or decline under the Base
+    License or under any other license.
+
+3.3 Relicensing, Later Versions and Compatible Licenses. Wherever the Base
+    License permits the Work, or any work containing it, to be used, combined,
+    converted or distributed under a later or different version of the Base
+    License, or under a secondary, compatible or other license, that option is
+    available only to Non-Excluded Persons and only on condition that the
+    Exclusion continues to apply in full to the Work. Any such license applies
+    only in its BANTROPIC form, that is, as that license combined with the
+    BANTROPIC Exclusion.
+
+3.4 Patents and Other Rights. Any patent license, covenant, immunity or other
+    right granted by the Base License does not extend to any Excluded Party or
+    to any act prohibited by Section E4.
+
+3.5 Names. The name of the Base License and the names and marks of its author
+    or steward may be used only to identify the Base License, not to name or
+    promote this license or the Work.
+
+==============================================================================
+APPENDIX A - BASE LICENSE: Apple Public Source License 1.1 (APSL-1.1)
+==============================================================================
+
+The following is the complete text of the Base License, Apple Public Source
+License 1.1 (SPDX identifier APSL-1.1), reproduced verbatim from the SPDX
+License List data and not modified in any way. Any copyright in this text
+belongs to its author or steward and it is reproduced under their permissions.
+Where the text contains placeholders such as <year> or <copyright holders>,
+they are completed by the Licensor's own copyright notice. In case of
+conflict, Parts 1 to 3 prevail.
+
+------------------------------------------------------------------------------
+
+APPLE PUBLIC SOURCE LICENSE
+Version 1.1 - April 19,1999
+
+Please read this License carefully before downloading this software.
+By downloading and using this software, you are agreeing to be bound by the terms of this License.  If you do not or cannot agree to the terms of this License, please do not download or use the software.
+
+1. General; Definitions.  This License applies to any program or other work which Apple Computer, Inc. ("Apple") publicly announces as subject to this Apple Public Source License and which contains a notice placed by Apple identifying such program or work as "Original Code" and stating that it is subject to the terms of this Apple Public Source License version 1.1 (or subsequent version thereof), as it may be revised from time to time by Apple ("License").  As used in this License:
+
+     1.1 "Affected Original Code" means only those specific portions of Original Code that allegedly infringe upon any party's intellectual property rights or are otherwise the subject of a claim of infringement.
+
+     1.2 "Applicable Patent Rights" mean: (a) in the case where Apple is the grantor of rights, (i) claims of patents that are now or hereafter acquired, owned by or assigned to Apple and (ii) that cover subject matter contained in the Original Code, but only to the extent necessary to use, reproduce and/or distribute the Original Code without infringement; and (b) in the case where You are the grantor of rights, (i) claims of patents that are now or hereafter acquired, owned by or assigned to You and (ii) that cover subject matter in Your Modifications, taken alone or in combination with Original Code.
+
+     1.3 "Covered Code" means the Original Code, Modifications, the combination of Original Code and any Modifications, and/or any respective portions thereof.
+
+     1.4 "Deploy" means to use, sublicense or distribute Covered Code other than for Your internal research and development (R&D), and includes without limitation, any and all internal use or distribution of Covered Code within Your business or organization except for R&D use, as well as direct or indirect sublicensing or distribution of Covered Code by You to any third party in any form or manner.
+
+     1.5 "Larger Work" means a work which combines Covered Code or portions thereof with code not governed by the terms of this License.
+
+     1.6 "Modifications" mean any addition to, deletion from, and/or change to, the substance and/or structure of Covered Code.  When code is released as a series of files, a Modification is: (a) any addition to or deletion from the contents of a file containing Covered Code; and/or (b) any new file or other representation of computer program statements that contains any part of Covered Code.
+
+     1.7 "Original Code" means (a) the Source Code of a program or other work as originally made available by Apple under this License, including the Source Code of any updates or upgrades to such programs or works made available by Apple under this License, and that has been expressly identified by Apple as such in the header file(s) of such work; and (b) the object code compiled from such Source Code and originally made available by Apple under this License.
+
+     1.8 "Source Code" means the human readable form of a program or other work that is suitable for making modifications to it, including all modules it contains, plus any associated interface definition files, scripts used to control compilation and installation of an executable (object code).
+
+     1.9 "You" or "Your" means an individual or a legal entity exercising rights under this License.  For legal entities, "You" or "Your" includes any entity which controls, is controlled by, or is under common control with, You, where "control" means (a) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (b) ownership of fifty percent (50%) or more of the outstanding shares or beneficial ownership of such entity.
+
+2. Permitted Uses; Conditions & Restrictions.  Subject to the terms and conditions of this License, Apple hereby grants You, effective on the date You accept this License and download the Original Code, a world-wide, royalty-free, non- exclusive license, to the extent of Apple's Applicable Patent Rights and copyrights covering the Original Code, to do the following:
+
+     2.1 You may use, copy, modify and distribute Original Code, with or without Modifications, solely for Your internal research and development, provided that You must in each instance:
+
+          (a) retain and reproduce in all copies of Original Code the copyright and other proprietary notices and disclaimers of Apple as they appear in the Original Code, and keep intact all notices in the Original Code that refer to this License;
+
+          (b) include a copy of this License with every copy of Source Code of Covered Code and documentation You distribute, and You may not offer or impose any terms on such Source Code that alter or restrict this License or the recipients' rights hereunder, except as permitted under Section 6; and
+
+          (c) completely and accurately document all Modifications that you have made and the date of each such Modification, designate the version of the Original Code you used, prominently include a file carrying such information with the Modifications, and duplicate the notice in Exhibit A in each file of the Source Code of all such Modifications.
+
+     2.2 You may Deploy Covered Code, provided that You must in each instance:
+
+          (a) satisfy all the conditions of Section 2.1 with respect to the Source Code of the Covered Code;
+
+          (b) make all Your Deployed Modifications publicly available in Source Code form via electronic distribution (e.g. download from a web site) under the terms of this License and subject to the license grants set forth in Section 3 below, and any additional terms You may choose to offer under Section 6.  You must continue to make the Source Code of Your Deployed Modifications available for as long as you Deploy the Covered Code or twelve (12) months from the date of initial Deployment, whichever is longer;
+
+          (c) if You Deploy Covered Code containing Modifications made by You, inform others of how to obtain those Modifications by filling out and submitting the information found at http://www.apple.com/publicsource/modifications.html, if available; and
+
+          (d) if You Deploy Covered Code in object code, executable form only, include a prominent notice, in the code itself as well as in related documentation, stating that Source Code of the Covered Code is available under the terms of this License with information on how and where to obtain such Source Code.
+
+3. Your Grants.  In consideration of, and as a condition to, the licenses granted to You under this License:
+
+     (a) You hereby grant to Apple and all third parties a non-exclusive, royalty-free license, under Your Applicable Patent Rights and other intellectual property rights owned or controlled by You, to use, reproduce, modify, distribute and Deploy Your Modifications of the same scope and extent as Apple's licenses under Sections 2.1 and 2.2; and
+
+     (b) You hereby grant to Apple and its subsidiaries a non-exclusive, worldwide, royalty-free, perpetual and irrevocable license, under Your Applicable Patent Rights and other intellectual property rights owned or controlled by You, to use, reproduce, execute, compile, display, perform, modify or have modified (for Apple and/or its subsidiaries), sublicense and distribute Your Modifications, in any form, through multiple tiers of distribution.
+
+4. Larger Works.  You may create a Larger Work by combining Covered Code with other code not governed by the terms of this License and distribute the Larger Work as a single product.  In each such instance, You must make sure the requirements of this License are fulfilled for the Covered Code or any portion thereof.
+
+5. Limitations on Patent License.  Except as expressly stated in Section 2, no other patent rights, express or implied, are granted by Apple herein.  Modifications and/or Larger Works may require additional patent licenses from Apple which Apple may grant in its sole discretion.
+
+6. Additional Terms.  You may choose to offer, and to charge a fee for, warranty, support, indemnity or liability obligations and/or other rights consistent with the scope of the license granted herein ("Additional Terms") to one or more recipients of Covered Code. However, You may do so only on Your own behalf and as Your sole responsibility, and not on behalf of Apple. You must obtain the recipient's agreement that any such Additional Terms are offered by You alone, and You hereby agree to indemnify, defend and hold Apple harmless for any liability incurred by or claims asserted against Apple by reason of any such Additional Terms.
+
+7. Versions of the License.  Apple may publish revised and/or new versions of this License from time to time.  Each version will be given a distinguishing version number.  Once Original Code has been published under a particular version of this License, You may continue to use it under the terms of that version. You may also choose to use such Original Code under the terms of any subsequent version of this License published by Apple.  No one other than Apple has the right to modify the terms applicable to Covered Code created under this License.
+
+8. NO WARRANTY OR SUPPORT.  The Original Code may contain in whole or in part pre-release, untested, or not fully tested works.  The Original Code may contain errors that could cause failures or loss of data, and may be incomplete or contain inaccuracies.  You expressly acknowledge and agree that use of the Original Code, or any portion thereof, is at Your sole and entire risk.  THE ORIGINAL CODE IS PROVIDED "AS IS" AND WITHOUT WARRANTY, UPGRADES OR SUPPORT OF ANY KIND AND APPLE AND APPLE'S LICENSOR(S) (FOR THE PURPOSES OF SECTIONS 8 AND 9, APPLE AND APPLE'S LICENSOR(S) ARE COLLECTIVELY REFERRED TO AS "APPLE") EXPRESSLY DISCLAIM ALL WARRANTIES AND/OR CONDITIONS, EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES AND/OR CONDITIONS OF MERCHANTABILITY OR SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF THIRD PARTY RIGHTS.  APPLE DOES NOT WARRANT THAT THE FUNCTIONS CONTAINED IN THE ORIGINAL CODE WILL MEET YOUR REQUIREMENTS, OR THAT THE OPERATION OF THE ORIGINAL CODE WILL BE UNINTERRUPTED OR ERROR- FREE, OR THAT DEFECTS IN THE ORIGINAL CODE WILL BE CORRECTED.  NO ORAL OR WRITTEN INFORMATION OR ADVICE GIVEN BY APPLE OR AN APPLE AUTHORIZED REPRESENTATIVE SHALL CREATE A WARRANTY OR IN ANY WAY INCREASE THE SCOPE OF THIS WARRANTY.  You acknowledge that the Original Code is not intended for use in the operation of nuclear facilities, aircraft navigation, communication systems, or air traffic control machines in which case the failure of the Original Code could lead to death, personal injury, or severe physical or environmental damage.
+
+9. Liability.
+
+     9.1 Infringement.  If any portion of, or functionality implemented by, the Original Code becomes the subject of a claim of infringement, Apple may, at its option: (a) attempt to procure the rights necessary for Apple and You to continue using the Affected Original Code; (b) modify the Affected Original Code so that it is no longer infringing; or (c) suspend Your rights to use, reproduce, modify, sublicense and distribute the Affected Original Code until a final determination of the claim is made by a court or governmental administrative agency of competent jurisdiction and Apple lifts the suspension as set forth below.  Such suspension of rights will be effective immediately upon Apple's posting of a notice to such effect on the Apple web site that is used for implementation of this License.  Upon such final determination being made, if Apple is legally able, without the payment of a fee or royalty, to resume use, reproduction, modification, sublicensing and distribution of the Affected Original Code, Apple will lift the suspension of rights to the Affected Original Code by posting a notice to such effect on the Apple web site that is used for implementation of this License.  If Apple suspends Your rights to Affected Original Code, nothing in this License shall be construed to restrict You, at Your option and subject to applicable law, from replacing the Affected Original Code with non-infringing code or independently negotiating for necessary rights from such third party.
+
+     9.2 LIMITATION OF LIABILITY.  UNDER NO CIRCUMSTANCES SHALL APPLE BE LIABLE FOR ANY INCIDENTAL, SPECIAL, INDIRECT OR CONSEQUENTIAL DAMAGES ARISING OUT OF OR RELATING TO THIS LICENSE OR YOUR USE OR INABILITY TO USE THE ORIGINAL CODE, OR ANY PORTION THEREOF, WHETHER UNDER A THEORY OF CONTRACT, WARRANTY, TORT (INCLUDING NEGLIGENCE), PRODUCTS LIABILITY OR OTHERWISE, EVEN IF APPLE HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES AND NOTWITHSTANDING THE FAILURE OF ESSENTIAL PURPOSE OF ANY REMEDY.  In no event shall Apple's total liability to You for all damages under this License exceed the amount of fifty dollars ($50.00).
+
+10. Trademarks.  This License does not grant any rights to use the trademarks or trade names "Apple", "Apple Computer", "Mac OS X", "Mac OS X Server" or any other trademarks or trade names belonging to Apple (collectively "Apple Marks") and no Apple Marks may be used to endorse or promote products derived from the Original Code other than as permitted by and in strict compliance at all times with Apple's third party trademark usage guidelines which are posted at http://www.apple.com/legal/guidelinesfor3rdparties.html.
+
+11. Ownership.  Apple retains all rights, title and interest in and to the Original Code and any Modifications made by or on behalf of Apple ("Apple Modifications"), and such Apple Modifications will not be automatically subject to this License.  Apple may, at its sole discretion, choose to license such Apple Modifications under this License, or on different terms from those contained in this License or may choose not to license them at all.  Apple's development, use, reproduction, modification, sublicensing and distribution of Covered Code will not be subject to this License.
+
+12. Termination.
+
+     12.1 Termination.  This License and the rights granted hereunder will terminate:
+
+          (a) automatically without notice from Apple if You fail to comply with any term(s) of this License and fail to cure such breach within 30 days of becoming aware of such breach;
+
+          (b) immediately in the event of the circumstances described in Section 13.5(b); or
+
+          (c) automatically without notice from Apple if You, at any time during the term of this License, commence an action for patent infringement against Apple.
+
+     12.2 Effect of Termination.  Upon termination, You agree to immediately stop any further use, reproduction, modification, sublicensing and distribution of the Covered Code and to destroy all copies of the Covered Code that are in your possession or control. All sublicenses to the Covered Code which have been properly granted prior to termination shall survive any termination of this License. Provisions which, by their nature, should remain in effect beyond the termination of this License shall survive, including but not limited to Sections 3, 5, 8, 9, 10, 11, 12.2 and 13.  Neither party will be liable to the other for compensation, indemnity or damages of any sort solely as a result of terminating this License in accordance with its terms, and termination of this License will be without prejudice to any other right or remedy of either party.
+
+13.  Miscellaneous.
+
+     13.1 Government End Users.  The Covered Code is a "commercial item" as defined in FAR 2.101.  Government software and technical data rights in the Covered Code include only those rights customarily provided to the public as defined in this License. This customary commercial license in technical data and software is provided in accordance with FAR 12.211 (Technical Data) and 12.212 (Computer Software) and, for Department of Defense purchases, DFAR 252.227-7015 (Technical Data -- Commercial Items) and 227.7202-3 (Rights in Commercial Computer Software or Computer Software Documentation).  Accordingly, all U.S. Government End Users acquire Covered Code with only those rights set forth herein.
+
+     13.2 Relationship of Parties.  This License will not be construed as creating an agency, partnership, joint venture or any other form of legal association between You and Apple, and You will not represent to the contrary, whether expressly, by implication, appearance or otherwise.
+
+     13.3 Independent Development.  Nothing in this License will impair Apple's right to acquire, license, develop, have others develop for it, market and/or distribute technology or products that perform the same or similar functions as, or otherwise compete with, Modifications, Larger Works, technology or products that You may
+develop, produce, market or distribute.
+
+     13.4 Waiver; Construction.  Failure by Apple to enforce any provision of this License will not be deemed a waiver of future enforcement of that or any other provision.  Any law or regulation which provides that the language of a contract shall be construed against the drafter will not apply to this License.
+
+     13.5 Severability.  (a) If for any reason a court of competent jurisdiction finds any provision of this License, or portion thereof, to be unenforceable, that provision of the License will be enforced to the maximum extent permissible so as to effect the economic benefits and intent of the parties, and the remainder of this License will continue in full force and effect. (b) Notwithstanding the foregoing, if applicable law prohibits or restricts You from fully and/or specifically complying with Sections 2 and/or 3 or prevents the enforceability of either of those Sections, this License will immediately terminate and You must immediately discontinue any use of the Covered Code and destroy all copies of it that are in your possession or control.
+
+     13.6 Dispute Resolution.  Any litigation or other dispute resolution between You and Apple relating to this License shall take place in the Northern District of California, and You and Apple hereby consent to the personal jurisdiction of, and venue in, the state and federal courts within that District with respect to this License. The application of the United Nations Convention on Contracts for the International Sale of Goods is expressly excluded.
+
+     13.7 Entire Agreement; Governing Law.  This License constitutes the entire agreement between the parties with respect to the subject matter hereof.  This License shall be governed by the laws of the United States and the State of California, except that body of California law concerning conflicts of law.
+
+     Where You are located in the province of Quebec, Canada, the following clause applies: The parties hereby confirm that they have requested that this License and all related documents be drafted in English. Les parties ont exige que le present contrat et tous les documents connexes soient rediges en anglais.
+
+EXHIBIT A.
+
+"Portions Copyright (c) 1999-2000 Apple Computer, Inc.  All Rights Reserved.  This file contains Original Code and/or Modifications of Original Code as defined in and that are subject to the Apple Public Source License Version 1.1 (the "License").  You may not use this file except in compliance with the License.  Please obtain a copy of the License at http://www.apple.com/publicsource and read it before using this file.
+
+The Original Code and all software distributed under the License are distributed on an "AS IS" basis, WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, AND APPLE HEREBY DISCLAIMS ALL SUCH WARRANTIES, INCLUDING WITHOUT LIMITATION, ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NON- INFRINGEMENT.  Please see the License for the specific language governing rights and limitations under the License."
+
+------------------------------------------------------------------------------
+
+END OF BANTROPIC-APSL-1.1

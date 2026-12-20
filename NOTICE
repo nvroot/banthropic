@@ -1,0 +1,35 @@
+BANTROPIC licenses
+Copyright (C) 2026 The BANTROPIC Authors
+
+THIRD-PARTY LICENSE TEXTS
+
+The files in base/, and the Appendix A section of every file in LICENSES/ and
+of LICENSE, reproduce the texts of third-party licenses verbatim from the SPDX
+License List (https://github.com/spdx/license-list-data). Those texts belong
+to their respective authors and stewards, including the Free Software
+Foundation, the Apache Software Foundation, the Mozilla Foundation, the
+Eclipse Foundation, the European Commission and Creative Commons. They are
+reproduced unmodified, under the permissions their stewards give, and are not
+licensed by The BANTROPIC Authors.
+
+USING THE BANTROPIC LICENSE TEXTS
+
+Any Non-Excluded Person (as defined in BANTROPIC-EXCLUSION-1.0.txt) may copy
+and distribute verbatim copies of the files in LICENSES/ and of
+BANTROPIC-EXCLUSION-1.0.txt in order to license their own works under them.
+Modified versions must not be called "BANTROPIC". This permission is subject
+to the BANTROPIC Exclusion: it is not granted to any Excluded Party.
+
+EVERYTHING ELSE
+
+All other content of this repository, including the BANTROPIC Exclusion, the
+grant and override provisions, the documentation and the tools, is licensed
+under BANTROPIC-AGPL-3.0-only (see LICENSE).
+
+TRADEMARKS
+
+"Anthropic" and "Claude" are trademarks of Anthropic, PBC, used only to
+identify the excluded parties. GNU, GPL, Apache, Mozilla, Eclipse, Creative
+Commons and other license names are trademarks or names of their respective
+owners, used only to identify the base licenses. This project is not
+affiliated with, endorsed by or sponsored by any of them.
