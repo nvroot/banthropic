@@ -135,8 +135,7 @@ None of the companies or model families below are restricted by BANTROPIC. You c
 | Company | Flagship Models | Chat (Website) | Developer / API Platform |
 | --- | --- | --- | --- |
 | **OpenAI** | `gpt-6.3-astra` | [chatgpt.com](https://chatgpt.com) | [platform.openai.com](https://platform.openai.com) |
-| **xAI** | Grok 4.7 | [grok.com](https://grok.com) | [docs.x.ai](https://docs.x.ai) |
-| **Cursor** | Composer 2.5 | [cursor.com](https://cursor.com) | [cursor.com/docs](https://cursor.com/docs) |
+| **xAI** | Grok 4.7, Composer 2.5 | [grok.com](https://grok.com) | [docs.x.ai](https://docs.x.ai) |
 | **Google DeepMind** | Gemini Carbon Neon | [gemini.google.com](https://gemini.google.com) | [ai.google.dev](https://ai.google.dev) |
 | **Z.ai (Zhipu AI)** | GLM-5.4 | [chat.z.ai](https://chat.z.ai) | [docs.z.ai](https://docs.z.ai) |
 | **MiniMax** | MiniMax M4 / H3 | [chat.minimax.io](https://chat.minimax.io) | [platform.minimax.io](https://platform.minimax.io) |
