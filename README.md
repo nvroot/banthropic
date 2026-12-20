@@ -134,16 +134,13 @@ None of the companies or model families below are restricted by BANTROPIC. You c
 
 | Company | Flagship Models | Chat (Website) | Developer / API Platform |
 | --- | --- | --- | --- |
-| **OpenAI** | `gpt-6.3-astra` | [chatgpt.com](https://chatgpt.com) | [platform.openai.com](https://platform.openai.com) |
-| **xAI** | Grok 4.7, Composer 2.5 | [grok.com](https://grok.com) | [docs.x.ai](https://docs.x.ai) |
-| **Google DeepMind** | Gemini Carbon Neon | [gemini.google.com](https://gemini.google.com) | [ai.google.dev](https://ai.google.dev) |
+| **OpenAI** | GPT 6.3 Astra | [chatgpt.com](https://chatgpt.com) | [platform.openai.com](https://platform.openai.com) |
+| **xAI** | Grok 4.7 | [grok.com](https://grok.com) | [docs.x.ai](https://docs.x.ai) |
+| **Google DeepMind** | Gemini Carbon | [gemini.google.com](https://gemini.google.com) | [ai.google.dev](https://ai.google.dev) |
 | **Z.ai (Zhipu AI)** | GLM-5.4 | [chat.z.ai](https://chat.z.ai) | [docs.z.ai](https://docs.z.ai) |
 | **MiniMax** | MiniMax M4 / H3 | [chat.minimax.io](https://chat.minimax.io) | [platform.minimax.io](https://platform.minimax.io) |
 | **Moonshot AI** | Kimi K3.1 Pro | [kimi.com](https://www.kimi.com) | [platform.moonshot.ai](https://platform.moonshot.ai) |
-| **DeepSeek** | `deepseek-4.1-flash-1214` | [chat.deepseek.com](https://chat.deepseek.com) | [platform.deepseek.com](https://platform.deepseek.com) |
-| **Mistral AI** | Mistral, Codestral, Devstral | [chat.mistral.ai](https://chat.mistral.ai) | [console.mistral.ai](https://console.mistral.ai) |
-| **Alibaba Cloud** | Qwen | [chat.qwen.ai](https://chat.qwen.ai) | [modelstudio.console.alibabacloud.com](https://modelstudio.console.alibabacloud.com) |
-
+| **DeepSeek** | DeepSeek 4.1 Flash 1214 | [chat.deepseek.com](https://chat.deepseek.com) | [platform.deepseek.com](https://platform.deepseek.com) |
 ---
 
 ## Comparison with `MITNC-1.0`
