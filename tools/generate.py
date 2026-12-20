@@ -28,6 +28,33 @@ REPO_LICENSE_ID = "AGPL-3.0-only"
 RULE = "=" * WIDTH
 
 
+def repo_preamble():
+    return "\n".join([
+    RULE,
+    "LICENSE OF THIS REPOSITORY",
+    RULE,
+    "",
+    paras(
+        f"This repository is licensed under BANTROPIC-{REPO_LICENSE_ID}, "
+        f"the license text that follows this notice. See NOTICE for "
+        f"third-party material.",
+        "Exception for the license texts. The files in LICENSES/ and the "
+        "standalone exclusion file are license texts, intended to be "
+        "copied into other projects. Applying one of them to your own "
+        "project, whether public or private, does not place your project "
+        f"under BANTROPIC-{REPO_LICENSE_ID} or under any license other "
+        "than the one you chose. Any Non-Excluded Person may copy and "
+        "distribute those files verbatim, without modification, for that "
+        "purpose, subject to the BANTROPIC Exclusion. Modified copies "
+        "must not be called \"BANTROPIC\". No Excluded Party is granted "
+        "this permission. The third-party texts in base/ remain subject "
+        "to their own terms (see NOTICE).",
+    ),
+    "",
+    "",
+])
+
+
 def wrap_source(text):
     """Wrap one-paragraph-per-line source text to WIDTH columns."""
     out = []
@@ -412,7 +439,7 @@ def main():
 
     (ROOT / "LICENSES.md").write_text(build_index(rows))
     repo = (OUT / f"BANTROPIC-{REPO_LICENSE_ID}.txt").read_text()
-    (ROOT / "LICENSE").write_text(repo)
+    (ROOT / "LICENSE").write_text(repo_preamble() + repo)
     print(f"generated {len(rows)} licenses")
 
 
