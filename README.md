@@ -91,7 +91,7 @@ If a company takes from the commons while banning developers without reason or p
 Pick any license from [`LICENSES/`](LICENSES/) (for example `BANTROPIC-MIT`, `BANTROPIC-Apache-2.0`, or `BANTROPIC-AGPL-3.0-only`) and copy it to `LICENSE`:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/nvroot/banthropic/main/LICENSES/BANTROPIC-AGPL-3.0-only.txt -o LICENSE
+curl -fsSL https://raw.githubusercontent.com/nvroot/banthropic/main/LICENSES/LicenseRef-BANTROPIC-AGPL-3.0-only.txt -o LICENSE
 ```
 
 ### 2. Add the SPDX identifier to source headers
@@ -105,7 +105,7 @@ SPDX-License-Identifier: LicenseRef-BANTROPIC-AGPL-3.0-only
 ### 3. Add a badge to your `README.md`
 
 ```markdown
-[![License: BANTROPIC-AGPL-3.0-only](https://img.shields.io/badge/License-BANTROPIC--AGPL--3.0--only-dc2626.svg)](https://github.com/nvroot/banthropic/blob/main/LICENSES/BANTROPIC-AGPL-3.0-only.txt)
+[![License: BANTROPIC-AGPL-3.0-only](https://img.shields.io/badge/License-BANTROPIC--AGPL--3.0--only-dc2626.svg)](https://github.com/nvroot/banthropic/blob/main/LICENSES/LicenseRef-BANTROPIC-AGPL-3.0-only.txt)
 ```
 
 For `package.json`, `pyproject.toml`, `Cargo.toml`, Go modules, REUSE compliance, and `robots.txt` rules blocking `ClaudeBot`, see **[`HOW-TO-APPLY.md`](HOW-TO-APPLY.md)**.
@@ -116,13 +116,13 @@ For `package.json`, `pyproject.toml`, `Cargo.toml`, Go modules, REUSE compliance
 
 | Goal | Recommended BANTROPIC License | SPDX Identifier |
 | --- | --- | --- |
-| **Strongest network / SaaS copyleft** | [`BANTROPIC-AGPL-3.0-only`](LICENSES/BANTROPIC-AGPL-3.0-only.txt) | `LicenseRef-BANTROPIC-AGPL-3.0-only` |
-| **Strong copyleft** | [`BANTROPIC-GPL-3.0-only`](LICENSES/BANTROPIC-GPL-3.0-only.txt) | `LicenseRef-BANTROPIC-GPL-3.0-only` |
-| **Library / file-level copyleft** | [`BANTROPIC-LGPL-3.0-only`](LICENSES/BANTROPIC-LGPL-3.0-only.txt) · [`BANTROPIC-MPL-2.0`](LICENSES/BANTROPIC-MPL-2.0.txt) | `LicenseRef-BANTROPIC-LGPL-3.0-only` · `LicenseRef-BANTROPIC-MPL-2.0` |
-| **Permissive + explicit patent grant** | [`BANTROPIC-Apache-2.0`](LICENSES/BANTROPIC-Apache-2.0.txt) | `LicenseRef-BANTROPIC-Apache-2.0` |
-| **Short & permissive** | [`BANTROPIC-MIT`](LICENSES/BANTROPIC-MIT.txt) · [`BANTROPIC-BSD-3-Clause`](LICENSES/BANTROPIC-BSD-3-Clause.txt) | `LicenseRef-BANTROPIC-MIT` · `LicenseRef-BANTROPIC-BSD-3-Clause` |
-| **Maximum permissiveness (replaces public domain)** | [`BANTROPIC-0BSD`](LICENSES/BANTROPIC-0BSD.txt) · [`BANTROPIC-CC0-1.0`](LICENSES/BANTROPIC-CC0-1.0.txt) · [`BANTROPIC-Unlicense`](LICENSES/BANTROPIC-Unlicense.txt) | `LicenseRef-BANTROPIC-0BSD` · `LicenseRef-BANTROPIC-CC0-1.0` |
-| **Docs, creative works & datasets** | [`BANTROPIC-CC-BY-4.0`](LICENSES/BANTROPIC-CC-BY-4.0.txt) · [`BANTROPIC-CC-BY-SA-4.0`](LICENSES/BANTROPIC-CC-BY-SA-4.0.txt) · [`BANTROPIC-ODbL-1.0`](LICENSES/BANTROPIC-ODbL-1.0.txt) | `LicenseRef-BANTROPIC-CC-BY-SA-4.0` · `LicenseRef-BANTROPIC-ODbL-1.0` |
+| **Strongest network / SaaS copyleft** | [`BANTROPIC-AGPL-3.0-only`](LICENSES/LicenseRef-BANTROPIC-AGPL-3.0-only.txt) | `LicenseRef-BANTROPIC-AGPL-3.0-only` |
+| **Strong copyleft** | [`BANTROPIC-GPL-3.0-only`](LICENSES/LicenseRef-BANTROPIC-GPL-3.0-only.txt) | `LicenseRef-BANTROPIC-GPL-3.0-only` |
+| **Library / file-level copyleft** | [`BANTROPIC-LGPL-3.0-only`](LICENSES/LicenseRef-BANTROPIC-LGPL-3.0-only.txt) · [`BANTROPIC-MPL-2.0`](LICENSES/LicenseRef-BANTROPIC-MPL-2.0.txt) | `LicenseRef-BANTROPIC-LGPL-3.0-only` · `LicenseRef-BANTROPIC-MPL-2.0` |
+| **Permissive + explicit patent grant** | [`BANTROPIC-Apache-2.0`](LICENSES/LicenseRef-BANTROPIC-Apache-2.0.txt) | `LicenseRef-BANTROPIC-Apache-2.0` |
+| **Short & permissive** | [`BANTROPIC-MIT`](LICENSES/LicenseRef-BANTROPIC-MIT.txt) · [`BANTROPIC-BSD-3-Clause`](LICENSES/LicenseRef-BANTROPIC-BSD-3-Clause.txt) | `LicenseRef-BANTROPIC-MIT` · `LicenseRef-BANTROPIC-BSD-3-Clause` |
+| **Maximum permissiveness (replaces public domain)** | [`BANTROPIC-0BSD`](LICENSES/LicenseRef-BANTROPIC-0BSD.txt) · [`BANTROPIC-CC0-1.0`](LICENSES/LicenseRef-BANTROPIC-CC0-1.0.txt) · [`BANTROPIC-Unlicense`](LICENSES/LicenseRef-BANTROPIC-Unlicense.txt) | `LicenseRef-BANTROPIC-0BSD` · `LicenseRef-BANTROPIC-CC0-1.0` |
+| **Docs, creative works & datasets** | [`BANTROPIC-CC-BY-4.0`](LICENSES/LicenseRef-BANTROPIC-CC-BY-4.0.txt) · [`BANTROPIC-CC-BY-SA-4.0`](LICENSES/LicenseRef-BANTROPIC-CC-BY-SA-4.0.txt) · [`BANTROPIC-ODbL-1.0`](LICENSES/LicenseRef-BANTROPIC-ODbL-1.0.txt) | `LicenseRef-BANTROPIC-CC-BY-SA-4.0` · `LicenseRef-BANTROPIC-ODbL-1.0` |
 
 Browse all **187** licenses in **[`LICENSES.md`](LICENSES.md)**.
 
@@ -168,7 +168,7 @@ None of the companies or model families below are restricted by BANTROPIC. You c
 
 ## How Each License File Is Built
 
-Every `LICENSES/BANTROPIC-<ID>.txt` file has five self-contained parts:
+Every `LICENSES/LicenseRef-BANTROPIC-<ID>.txt` file has five self-contained parts:
 
 1. **Notice** — states clearly that `BANTROPIC-<ID>` is an independent source-available license, not the original license and not OSI/FSF-approved.
 2. **Part 1 — Grant** — grants every `Non-Excluded Person` all permissions of the Base License subject to its conditions, Part 2, and Part 3.
@@ -186,7 +186,9 @@ Every `LICENSES/BANTROPIC-<ID>.txt` file has five self-contained parts:
 
 | Path | Description |
 | --- | --- |
-| [`LICENSES/`](LICENSES/) | All 187 generated `BANTROPIC-<SPDX-ID>.txt` license files |
+| [`LICENSES/`](LICENSES/) | All 187 generated `LicenseRef-BANTROPIC-<SPDX-ID>.txt` license files (named per the [REUSE](https://reuse.software) spec), plus two support texts for third-party material |
+| [`licenses.json`](licenses.json) | Machine-readable index of all 187 licenses: SPDX `LicenseRef`, base license, file path, OSI/FSF flags |
+| [`REUSE.toml`](REUSE.toml) | REUSE copyright and license annotations for this repository |
 | [`LICENSES.md`](LICENSES.md) | Searchable table of all 187 licenses with `LicenseRef-BANTROPIC-*` identifiers |
 | [`BANTROPIC-EXCLUSION-1.0.txt`](BANTROPIC-EXCLUSION-1.0.txt) | Standalone text of the BANTROPIC Exclusion v1.0 |
 | [`HOW-TO-APPLY.md`](HOW-TO-APPLY.md) | Step-by-step setup for source headers, package managers, REUSE, and `robots.txt` |

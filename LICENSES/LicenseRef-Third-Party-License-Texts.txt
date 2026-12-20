@@ -1,0 +1,9 @@
+Third-party license texts.
+
+The files in base/ reproduce, verbatim and unmodified, the texts of third-
+party licenses taken from the SPDX License List
+(https://github.com/spdx/license-list-data). Each text belongs to its author
+or steward, who retains all rights in it. The texts are reproduced here only
+to identify and document the licenses; they are not licensed by The BANTROPIC
+Authors and are not placed under any BANTROPIC license. Each text remains
+subject to whatever terms its author or steward applies to it.

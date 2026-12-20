@@ -1,0 +1,41 @@
+# SPDX-FileCopyrightText: 2026 The BANTROPIC Authors
+# SPDX-License-Identifier: LicenseRef-BANTROPIC-AGPL-3.0-only
+#
+# REUSE annotations for this repository (https://reuse.software).
+# The license texts themselves are in LICENSES/, named by SPDX identifier.
+
+version = 1
+
+# Everything authored for this repository.
+[[annotations]]
+path = [
+  "README.md",
+  "HOW-TO-APPLY.md",
+  "COMPATIBILITY.md",
+  "CONTRIBUTING.md",
+  "LICENSES.md",
+  "BANTROPIC-EXCLUSION-1.0.txt",
+  "NOTICE",
+  "LICENSE",
+  "licenses.json",
+  "banthropic.png",
+  ".gitignore",
+  "tools/templates/**",
+]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 The BANTROPIC Authors"
+SPDX-License-Identifier = "LicenseRef-BANTROPIC-AGPL-3.0-only"
+
+# Third-party license texts reproduced verbatim from the SPDX License List.
+[[annotations]]
+path = "base/**"
+precedence = "closest"
+SPDX-FileCopyrightText = "The respective authors and stewards of each license text"
+SPDX-License-Identifier = "LicenseRef-Third-Party-License-Texts"
+
+# SPDX license list metadata (SPDX license-list-data is dedicated to CC0-1.0).
+[[annotations]]
+path = "tools/spdx-licenses.json"
+precedence = "closest"
+SPDX-FileCopyrightText = "SPDX Workgroup a Series of LF Projects, LLC"
+SPDX-License-Identifier = "CC0-1.0"

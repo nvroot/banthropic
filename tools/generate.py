@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 The BANTROPIC Authors
+# SPDX-License-Identifier: LicenseRef-BANTROPIC-AGPL-3.0-only
 """Generate the BANTROPIC license family from verbatim SPDX base texts.
 
 Inputs:
@@ -8,8 +10,11 @@ Inputs:
 
 Outputs:
   BANTROPIC-EXCLUSION-1.0.txt
-  LICENSES/BANTROPIC-<SPDX-ID>.txt
+  LICENSES/LicenseRef-BANTROPIC-<SPDX-ID>.txt   (REUSE-style file names)
+  LICENSES/LicenseRef-Third-Party-License-Texts.txt
+  LICENSES/CC0-1.0.txt             (license of tools/spdx-licenses.json)
   LICENSES.md
+  licenses.json                    (machine-readable index)
   LICENSE                          (this repository's own license)
 """
 
@@ -410,7 +415,7 @@ def build_index(rows):
     for m in rows:
         lid = m["licenseId"]
         lines.append(
-            f"| [BANTROPIC-{lid}](LICENSES/BANTROPIC-{lid}.txt) "
+            f"| [BANTROPIC-{lid}](LICENSES/LicenseRef-BANTROPIC-{lid}.txt) "
             f"| {m['name'].replace('|', '/')} | {kind(lid)} "
             f"| {'yes' if m.get('isOsiApproved') else ''} "
             f"| {'yes' if m.get('isFsfLibre') else ''} "
@@ -425,20 +430,61 @@ def build_index(rows):
     return "\n".join(lines)
 
 
+THIRD_PARTY_TEXT = paras(
+    "Third-party license texts.",
+    "The files in base/ reproduce, verbatim and unmodified, the texts of "
+    "third-party licenses taken from the SPDX License List "
+    "(https://github.com/spdx/license-list-data). Each text belongs to its "
+    "author or steward, who retains all rights in it. The texts are "
+    "reproduced here only to identify and document the licenses; they are "
+    "not licensed by The BANTROPIC Authors and are not placed under any "
+    "BANTROPIC license. Each text remains subject to whatever terms its "
+    "author or steward applies to it.",
+) + "\n"
+
+
+def build_json(rows):
+    out = []
+    for m in rows:
+        lid = m["licenseId"]
+        out.append({
+            "id": f"BANTROPIC-{lid}",
+            "spdx": f"LicenseRef-BANTROPIC-{lid}",
+            "name": f"{m['name']} + BANTROPIC Exclusion {VERSION}",
+            "base_spdx": lid,
+            "base_name": m["name"],
+            "type": kind(lid),
+            "base_osi_approved": bool(m.get("isOsiApproved")),
+            "base_fsf_libre": bool(m.get("isFsfLibre")),
+            "file": f"LICENSES/LicenseRef-BANTROPIC-{lid}.txt",
+            "osi_approved": False,
+            "source_available": True,
+        })
+    return {"exclusion_version": VERSION, "licenses": out}
+
+
 def main():
     exclusion = wrap_source((TOOLS / "templates" / "exclusion.txt").read_text())
     (ROOT / "BANTROPIC-EXCLUSION-1.0.txt").write_text(exclusion + "\n")
 
     rows = load_ids()
     OUT.mkdir(exist_ok=True)
-    for old in OUT.glob("BANTROPIC-*.txt"):
-        old.unlink()
+    for pattern in ("BANTROPIC-*.txt", "LicenseRef-BANTROPIC-*.txt"):
+        for old in OUT.glob(pattern):
+            old.unlink()
     for meta in rows:
         text = build_license(meta, exclusion)
-        (OUT / f"BANTROPIC-{meta['licenseId']}.txt").write_text(text)
+        (OUT / f"LicenseRef-BANTROPIC-{meta['licenseId']}.txt").write_text(text)
+
+    # REUSE support texts for third-party material in this repository.
+    (OUT / "LicenseRef-Third-Party-License-Texts.txt").write_text(
+        THIRD_PARTY_TEXT)
+    (OUT / "CC0-1.0.txt").write_text((BASE / "CC0-1.0.txt").read_text())
 
     (ROOT / "LICENSES.md").write_text(build_index(rows))
-    repo = (OUT / f"BANTROPIC-{REPO_LICENSE_ID}.txt").read_text()
+    (ROOT / "licenses.json").write_text(
+        json.dumps(build_json(rows), indent=2) + "\n")
+    repo = (OUT / f"LicenseRef-BANTROPIC-{REPO_LICENSE_ID}.txt").read_text()
     (ROOT / "LICENSE").write_text(repo_preamble() + repo)
     print(f"generated {len(rows)} licenses")
 

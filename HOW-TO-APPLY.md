@@ -14,7 +14,7 @@ Copy the license you chose from [`LICENSES/`](LICENSES/) to the root of your
 project as `LICENSE`, unchanged:
 
 ```sh
-cp LICENSES/BANTROPIC-AGPL-3.0-only.txt /path/to/your-project/LICENSE
+cp LICENSES/LicenseRef-BANTROPIC-AGPL-3.0-only.txt /path/to/your-project/LICENSE
 ```
 
 Do not edit the license text. Put your own copyright notice in a separate
@@ -22,8 +22,19 @@ Do not edit the license text. Put your own copyright notice in a separate
 fills in placeholders such as `<year>` and `<copyright holders>` in the
 appendix.
 
-If you follow the [REUSE](https://reuse.software) convention, store the file
-as `LICENSES/LicenseRef-BANTROPIC-AGPL-3.0-only.txt` instead.
+If you follow the [REUSE](https://reuse.software) convention, copy the file
+into your project's `LICENSES/` directory under its exact SPDX name. The files
+in this repository's `LICENSES/` directory are already named that way, so no
+renaming is needed:
+
+```sh
+mkdir -p LICENSES
+cp LICENSES/LicenseRef-BANTROPIC-AGPL-3.0-only.txt /path/to/your-project/LICENSES/
+```
+
+Then use `SPDX-License-Identifier: LicenseRef-BANTROPIC-AGPL-3.0-only` in your
+file headers or in a `REUSE.toml`. See this repository's
+[`REUSE.toml`](REUSE.toml) for an example.
 
 ## 3. Add file headers
 
